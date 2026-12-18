@@ -8,7 +8,7 @@ A Python tool that cleans messy purchase-order data and answers four questions a
 4. **Do we depend too much on one supplier?** Flags any supplier with more than 30% of total spend (concentration risk)
 
 ![dashboard](images/dashboard.png)
-<!-- TODO: add the link to the deployed app here -->
+**Live demo:** https://kashish-spend-analyser.streamlit.app
 
 ## Key findings (sample data)
 
