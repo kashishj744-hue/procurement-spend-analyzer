@@ -1,0 +1,1226 @@
+po_number,order_date,supplier,material,category,quantity,unit_price_eur,cost_center
+PO-4500270,2026-07-24, bosch gmbh,M-1002 Electric motor,Production,1,1261.77,CC-400 Admin
+PO-4500862,2026-05-17,Staples,M-4002 Toner cartridge,Office,5,79.31,CC-300 IT
+PO-4500289,2026-07-29,Würth AG,M-3002 Cable 50m,Electronics,1,35.04,CC-200 Maintenance
+PO-4500480,2026-11-07,Siemens AG ,M-1001 Hydraulic pump,Production,1,961.39,CC-200 Maintenance
+PO-4500136,2026-09-09,Local Hardware Weiden,M-2001 Screws M8 (100),MRO,5,12.54,CC-400 Admin
+PO-4501013,2026-09-04,Siemens AG,M-1001 Hydraulic pump,Production,1,939.24,CC-300 IT
+PO-4500501,2026-01-24,Würth,M-2001 Screws M8 (100),MRO,10,10.77,CC-100 Production
+PO-4501018,2026-04-09,Staples Deutschland,M-4001 Printer paper,Office,2,23.89,CC-200 Maintenance
+PO-4500866,2026-04-30,Staples Deutschland,M-4001 Printer paper,Office,1,21.92,CC-300 IT
+PO-4500237,2026-12-03,Wuerth AG,M-2003 Drill bit set,MRO,10,67.52,CC-300 IT
+PO-4500568,2026-07-22,HOFFMANN GROUP,M-2002 Safety gloves,MRO,10,4.62,CC-100 Production
+PO-4500240,2026-09-27,Conrad Electronic,M-3001 Sensor module,Electronics,2,120.91,CC-400 Admin
+PO-4500356,2026-10-24,Hoffmann Group,M-2003 Drill bit set,MRO,1,,CC-100 Production
+PO-4500450,2026-03-28,Hoffmann,M-2003 Drill bit set,MRO,2,66.76,CC-400 Admin
+PO-4500591,2026-04-16,Quickparts,M-2002 Safety gloves,MRO,10,4.79,CC-400 Admin
+PO-4500041,2026-06-01,Wuerth AG,M-3002 Cable 50m,Electronics,10,42.14,CC-100 Production
+PO-4500607,2026-04-10,Bosch GmbH,M-1001 Hydraulic pump,Production,1,950.5,CC-400 Admin
+PO-4500476,2026-04-20,HOFFMANN GROUP,M-2001 Screws M8 (100),MRO,2,12.08,CC-200 Maintenance
+PO-4500336,2026-04-01,Hoffmann Group,M-2001 Screws M8 (100),MRO,20,13.87,CC-400 Admin
+PO-4500177,2026-11-14,Siemens AG ,M-1002 Electric motor,Production,1,1358.48,CC-300 IT
+PO-4501052,2026-04-28,Local Hardware Weiden,M-2001 Screws M8 (100),MRO,10,12.6,CC-400 Admin
+PO-4500166,2026-06-01,Würth AG,M-3002 Cable 50m,Electronics,20,32.76,CC-400 Admin
+PO-4500251,2026-05-20,Hoffmann,M-2003 Drill bit set,MRO,10,69.4,CC-200 Maintenance
+PO-4500605,2026-06-07,SIEMENS,M-1002 Electric motor,Production,1,1163.13,CC-300 IT
+PO-4500268,2026-10-06,Local Hardware Weiden,M-2003 Drill bit set,MRO,10,68.35,CC-300 IT
+PO-4500984,2026-10-16,SIEMENS,M-1001 Hydraulic pump,Production,1,966.44,CC-100 Production
+PO-4500481,2026-05-03,Würth,M-3002 Cable 50m,Electronics,1,34.75,CC-400 Admin
+PO-4500896,2026-08-20,Conrad,M-3002 Cable 50m,Electronics,2,39.42,CC-100 Production
+PO-4500320,2026-10-21,Local Hardware Weiden,M-2001 Screws M8 (100),MRO,20,13.17,CC-200 Maintenance
+PO-4500978,2026-02-27,Siemens AG ,M-1001 Hydraulic pump,Production,1,756.54,CC-400 Admin
+PO-4500393,2026-09-26,Wuerth AG,M-2001 Screws M8 (100),MRO,50,13.9,CC-200 Maintenance
+PO-4500630,2026-02-26, bosch gmbh,M-1001 Hydraulic pump,Production,1,758.84,CC-200 Maintenance
+PO-4500657,2026-11-21,Bosch GmbH,M-1002 Electric motor,Production,1,1254.12,CC-400 Admin
+PO-4500551,2026-07-13,Hoffmann,M-2001 Screws M8 (100),MRO,50,10.97,CC-400 Admin
+PO-4500012,2026-11-24,Wuerth AG,M-3002 Cable 50m,Electronics,2,35.63,CC-300 IT
+PO-4501093,2026-09-19,Staples Deutschland,M-4001 Printer paper,Office,2,24.17,CC-300 IT
+PO-4500004,2026-01-04,Hoffmann Group,M-2002 Safety gloves,MRO,20,3.64,CC-400 Admin
+PO-4500137,2026-02-23,Siemens AG,M-3001 Sensor module,Electronics,10,152.53,CC-300 IT
+PO-4500830,2026-01-10,Siemens AG ,M-1001 Hydraulic pump,Production,5,942.31,CC-300 IT
+PO-4500644,2026-03-22,Staples,M-4002 Toner cartridge,Office,1,153.11,CC-400 Admin
+PO-4500636,2026-07-25,SIEMENS,M-3001 Sensor module,Electronics,5,124.57,CC-400 Admin
+PO-4500525,2026-08-07,Staples Deutschland,M-4001 Printer paper,Office,5,21.46,CC-300 IT
+PO-4500353,2026-04-16,Quickparts,M-4002 Toner cartridge,Office,50,84.96,CC-100 Production
+PO-4501077,2026-06-17,Würth,M-3002 Cable 50m,Electronics,10,35.76,CC-400 Admin
+PO-4500445,2026-03-13,Staples Deutschland,M-4002 Toner cartridge,Office,1,81.2,CC-300 IT
+PO-4500719,2026-01-21,Staples,M-4001 Printer paper,Office,2,23.05,CC-100 Production
+PO-4500717,2026-09-07,Conrad Electronic,M-3001 Sensor module,Electronics,10,158.1,CC-100 Production
+PO-4500016,2026-10-15,HOFFMANN GROUP,M-2003 Drill bit set,MRO,1,67.1,CC-300 IT
+PO-4500336,2026-04-01,Hoffmann Group,M-2001 Screws M8 (100),MRO,20,13.87,CC-400 Admin
+PO-4500515,2026-03-03,Staples Deutschland,M-4001 Printer paper,Office,50,22.83,CC-200 Maintenance
+PO-4501173,2026-01-15,Wuerth AG,M-2002 Safety gloves,MRO,20,4.13,CC-300 IT
+PO-4501191,2026-02-21,QuickParts Online,M-3001 Sensor module,Electronics,2,159.49,CC-300 IT
+PO-4500997,2026-05-17,Würth AG,M-3002 Cable 50m,Electronics,1,"42,98",CC-300 IT
+PO-4500407,2026-02-07,Bosch GmbH,M-1002 Electric motor,Production,1,1163.34,CC-300 IT
+PO-4500502,2026-06-09,Staples,M-4001 Printer paper,Office,1,24.81,CC-100 Production
+PO-4500035,2026-02-25,Siemens AG,M-1001 Hydraulic pump,Production,10,741.51,CC-200 Maintenance
+PO-4500770,2026-09-27,Quickparts,M-2002 Safety gloves,MRO,2,4.55,CC-400 Admin
+PO-4501132,2026-09-11,Staples,M-4001 Printer paper,Office,1,18.74,CC-300 IT
+PO-4501192,2026-11-05,Staples,M-4002 Toner cartridge,Office,1,76.69,CC-400 Admin
+PO-4500218,2026-07-01,Conrad Electronic,M-3002 Cable 50m,Electronics,2,43.55,CC-400 Admin
+PO-4500560,2026-05-31,conrad electronic,M-3001 Sensor module,Electronics,1,147.7,CC-400 Admin
+PO-4500651,2026-08-21,Conrad,M-3001 Sensor module,Electronics,100,128.21,CC-400 Admin
+PO-4500684,2026-05-25,Würth AG,M-3002 Cable 50m,Electronics,2,37.47,CC-300 IT
+PO-4500620,2026-09-16,QuickParts Online,M-2002 Safety gloves,MRO,5,6.0,CC-100 Production
+PO-4501126,2026-09-14,Siemens AG ,M-3001 Sensor module,Electronics,1,138.84,CC-200 Maintenance
+PO-4500844,2026-06-11,Quickparts,M-4002 Toner cartridge,Office,1,87.93,CC-300 IT
+PO-4500118,2026-01-28,Bosch,M-1001 Hydraulic pump,Production,1,887.1,CC-200 Maintenance
+PO-4500391,2026-09-30,Staples,M-4001 Printer paper,Office,5,33.37,CC-100 Production
+PO-4500150,2026-05-03,Staples,M-4001 Printer paper,Office,10,22.91,CC-200 Maintenance
+PO-4500658,2026-01-03,Staples Deutschland,M-4001 Printer paper,Office,1,23.19,CC-400 Admin
+PO-4500107,2026-08-19,Wuerth AG,M-2002 Safety gloves,MRO,2,3.87,CC-400 Admin
+PO-4500209,2026-01-16,Local Hardware Weiden,M-2001 Screws M8 (100),MRO,5,10.97,CC-200 Maintenance
+PO-4500490,2026-12-03,Staples Deutschland,M-4001 Printer paper,Office,2,23.28,CC-100 Production
+PO-4500363,2026-03-21,WÜRTH,M-2002 Safety gloves,MRO,50,4.02,CC-200 Maintenance
+PO-4500991,2026-05-02,Staples,M-4001 Printer paper,Office,1,18.92,CC-200 Maintenance
+PO-4500656,2026-04-08,HOFFMANN GROUP,M-2002 Safety gloves,MRO,100,4.83,CC-300 IT
+PO-4500960,2026-03-30,QuickParts Online,M-3001 Sensor module,Electronics,5,132.78,CC-400 Admin
+PO-4500790,2026-02-10,QuickParts Online,M-2002 Safety gloves,MRO,2,3.86,CC-200 Maintenance
+PO-4500221,2026-07-05,Local Hardware Weiden,M-2001 Screws M8 (100),MRO,1,12.04,CC-400 Admin
+PO-4500815,2026-08-15,Siemens AG,M-1002 Electric motor,Production,5,1051.55,CC-100 Production
+PO-4500033,2026-04-08,Hoffmann Group,M-2002 Safety gloves,MRO,5,3.92,CC-100 Production
+PO-4500848,2026-04-24,Hoffmann Group,M-2003 Drill bit set,MRO,2,57.62,CC-300 IT
+PO-4501146,2026-09-12,Staples,M-4001 Printer paper,Office,2,22.71,CC-300 IT
+PO-4500600,2026-09-12,Local Hardware Weiden,M-2001 Screws M8 (100),MRO,10,16.51,CC-300 IT
+PO-4500634,2026-03-12,Siemens AG ,M-1002 Electric motor,Production,1,1656.65,CC-200 Maintenance
+PO-4500934,2026-09-12,Siemens AG,M-1001 Hydraulic pump,Production,1,864.05,CC-300 IT
+PO-4500208,2026-10-17, bosch gmbh,M-1001 Hydraulic pump,Production,2,924.35,CC-100 Production
+PO-4500629,2026-09-04,SIEMENS,M-1001 Hydraulic pump,Production,10,784.22,CC-200 Maintenance
+PO-4500433,2026-02-28,Conrad Electronic,M-3001 Sensor module,Electronics,10,149.07,CC-300 IT
+PO-4500355,2026-06-07,Staples Deutschland,M-4001 Printer paper,Office,10,19.52,CC-400 Admin
+PO-4500052,2026-02-24,HOFFMANN GROUP,M-2001 Screws M8 (100),MRO,50,12.53,CC-200 Maintenance
+PO-4500401,2026-10-28,Conrad Electronic,M-3001 Sensor module,Electronics,1,154.23,CC-400 Admin
+PO-4500611,2026-04-18,BOSCH GMBH,M-1001 Hydraulic pump,Production,1,969.39,CC-200 Maintenance
+PO-4500254,2026-01-15,Conrad,M-3002 Cable 50m,Electronics,2,32.6,CC-100 Production
+PO-4500886,2026-03-16,Staples Deutschland,M-4002 Toner cartridge,Office,1,77.55,CC-300 IT
+PO-4500666,2026-01-13,Conrad,M-3002 Cable 50m,Electronics,5,40.57,CC-200 Maintenance
+PO-4500157,2026-11-21,Bosch GmbH,M-1002 Electric motor,Production,1,1082.39,CC-400 Admin
+PO-4500465,2026-03-08,Würth,M-2003 Drill bit set,MRO,5,60.59,CC-300 IT
+PO-4500167,2026-01-26,HOFFMANN GROUP,M-2003 Drill bit set,MRO,5,"68,97",CC-400 Admin
+PO-4500306,2026-05-04,BOSCH GMBH,M-1002 Electric motor,Production,1,1289.37,CC-300 IT
+PO-4500716,2026-10-17,Staples Deutschland,M-4001 Printer paper,Office,1,22.47,CC-400 Admin
+PO-4500943,2026-08-14,Würth AG,M-2003 Drill bit set,MRO,2,74.68,CC-300 IT
+PO-4501148,2026-06-11,Conrad,M-3002 Cable 50m,Electronics,1,41.66,CC-400 Admin
+PO-4500740,2026-04-16,Staples,M-4002 Toner cartridge,Office,1,88.44,CC-400 Admin
+PO-4500818,2026-11-23,Bosch,M-1001 Hydraulic pump,Production,1,875.65,CC-200 Maintenance
+PO-4501034,2026-11-24,Staples,M-4001 Printer paper,Office,20,22.89,CC-400 Admin
+PO-4500051,2026-10-11,Staples,M-4002 Toner cartridge,Office,2,92.64,CC-100 Production
+PO-4501102,2026-01-22,WÜRTH,M-3002 Cable 50m,Electronics,5,39.91,CC-300 IT
+PO-4500884,2026-09-26,Local Hardware Weiden,M-2003 Drill bit set,MRO,1,56.06,CC-400 Admin
+PO-4500086,2026-03-20,Wuerth AG,M-2001 Screws M8 (100),MRO,2,12.55,CC-100 Production
+PO-4500761,2026-06-11,Quickparts,M-2002 Safety gloves,MRO,5,4.78,CC-300 IT
+PO-4500335,2026-02-15,Local Hardware Weiden,M-2003 Drill bit set,MRO,100,63.01,CC-100 Production
+PO-4500029,2026-04-26,QuickParts Online,M-4002 Toner cartridge,Office,1,78.01,CC-300 IT
+PO-4500723,2026-04-28,Bosch GmbH,M-1001 Hydraulic pump,Production,5,826.26,CC-300 IT
+PO-4500698,2026-01-03,Staples,M-4002 Toner cartridge,Office,5,78.91,
+PO-4500024,2026-07-05,Staples,M-4001 Printer paper,Office,5,20.76,CC-200 Maintenance
+PO-4500892,2026-01-08,SIEMENS,M-1001 Hydraulic pump,Production,2,890.88,
+PO-4500247,2026-06-08,Staples,M-4001 Printer paper,Office,2,22.24,CC-200 Maintenance
+PO-4500937,2026-09-05,Staples,M-4001 Printer paper,Office,1,22.36,CC-300 IT
+PO-4500613,2026-01-20,Wuerth AG,M-3002 Cable 50m,Electronics,20,,CC-300 IT
+PO-4500626,2026-11-13,Conrad Electronic,M-3002 Cable 50m,Electronics,20,40.22,CC-300 IT
+PO-4500400,2026-05-24,Bosch GmbH,M-1001 Hydraulic pump,Production,10,751.38,CC-200 Maintenance
+PO-4501014,2026-01-29,QuickParts Online,M-3001 Sensor module,Electronics,5,138.42,CC-300 IT
+PO-4500327,2026-05-21,SIEMENS,M-3001 Sensor module,Electronics,10,160.43,CC-100 Production
+PO-4501163,2026-10-21,Würth,M-2003 Drill bit set,MRO,1,65.66,CC-200 Maintenance
+PO-4500797,2026-10-30,Local Hardware Weiden,M-2001 Screws M8 (100),MRO,5,13.11,CC-400 Admin
+PO-4501044,2026-06-16,Siemens AG,M-3001 Sensor module,Electronics,1,144.84,CC-100 Production
+PO-4501196,2026-03-10,SIEMENS,M-3001 Sensor module,Electronics,1,156.8,CC-200 Maintenance
+PO-4500140,2026-04-07,Quickparts,M-4002 Toner cartridge,Office,1,"85,68",CC-400 Admin
+PO-4501099,2026-10-30,Staples,M-4001 Printer paper,Office,2,20.66,CC-100 Production
+PO-4500967,2026-10-09,Hoffmann Group,M-2001 Screws M8 (100),MRO,2,13.77,CC-100 Production
+PO-4500665,2026-10-20,Quickparts,M-3001 Sensor module,Electronics,5,143.3,CC-300 IT
+PO-4500073,2026-11-07,HOFFMANN GROUP,M-2002 Safety gloves,MRO,5,4.34,CC-300 IT
+PO-4500824,2026-10-13,Staples,M-4001 Printer paper,Office,20,24.02,CC-400 Admin
+PO-4500296,2026-11-25,Bosch,M-1001 Hydraulic pump,Production,1,732.92,CC-200 Maintenance
+PO-4500852,2026-06-16,Conrad,M-3002 Cable 50m,Electronics,2,39.31,CC-200 Maintenance
+PO-4500699,2026-06-26,Hoffmann Group,M-2003 Drill bit set,MRO,2,73.46,CC-400 Admin
+PO-4500446,2026-01-05,Staples,M-4001 Printer paper,Office,5,19.9,CC-200 Maintenance
+PO-4500221,2026-07-05,Local Hardware Weiden,M-2001 Screws M8 (100),MRO,1,12.04,CC-400 Admin
+PO-4500287,2026-10-21,Staples,M-4001 Printer paper,Office,5,25.17,CC-400 Admin
+PO-4500036,2026-08-05,QuickParts Online,M-2002 Safety gloves,MRO,1,4.54,CC-300 IT
+PO-4501193,2026-04-05, bosch gmbh,M-1001 Hydraulic pump,Production,1,821.44,CC-200 Maintenance
+PO-4500819,2026-04-22,Conrad Electronic,M-3001 Sensor module,Electronics,5,157.61,CC-200 Maintenance
+PO-4500953,2026-12-07,Conrad,M-3002 Cable 50m,Electronics,10,39.18,CC-300 IT
+PO-4501189,2026-11-26,Hoffmann,M-2001 Screws M8 (100),MRO,5,11.15,CC-100 Production
+PO-4501175,2026-01-15,WÜRTH,M-2002 Safety gloves,MRO,5,4.72,CC-300 IT
+PO-4500060,2026-04-01,Würth,M-2001 Screws M8 (100),MRO,50,13.65,CC-100 Production
+PO-4500160,2026-04-03,QuickParts Online,M-4002 Toner cartridge,Office,100,83.12,CC-200 Maintenance
+PO-4500200,2026-03-20,Quickparts,M-3001 Sensor module,Electronics,50,132.44,CC-100 Production
+PO-4501007,2026-04-13,Staples,M-4001 Printer paper,Office,1,22.15,CC-200 Maintenance
+PO-4500284,2026-02-03,Bosch,M-1002 Electric motor,Production,1,1361.83,CC-300 IT
+PO-4500906,2026-01-27,Würth,M-2001 Screws M8 (100),MRO,2,14.11,CC-300 IT
+PO-4500685,2026-06-01,QuickParts Online,M-4002 Toner cartridge,Office,1,77.61,CC-300 IT
+PO-4500743,2026-10-13,Hoffmann,M-2002 Safety gloves,MRO,10,,CC-200 Maintenance
+PO-4500627,2026-11-08,Siemens AG,M-1002 Electric motor,Production,1,1300.75,CC-300 IT
+PO-4500835,2026-10-20,Staples,M-4001 Printer paper,Office,1,19.15,CC-400 Admin
+PO-4500424,2026-05-10,Local Hardware Weiden,M-2001 Screws M8 (100),MRO,1,12.74,CC-400 Admin
+PO-4500612,2026-08-11,Staples,M-4001 Printer paper,Office,20,24.43,CC-400 Admin
+PO-4500008,2026-02-05,QuickParts Online,M-3001 Sensor module,Electronics,1,126.64,CC-200 Maintenance
+PO-4501147,2026-10-04,QuickParts Online,M-4002 Toner cartridge,Office,100,97.65,CC-100 Production
+PO-4500425,2026-11-03,Conrad,M-3002 Cable 50m,Electronics,5,41.14,CC-400 Admin
+PO-4500839,2026-02-06,Local Hardware Weiden,M-2003 Drill bit set,MRO,5,65.12,CC-100 Production
+PO-4500642,2026-06-23,Bosch GmbH,M-1001 Hydraulic pump,Production,5,903.31,CC-400 Admin
+PO-4500235,2026-06-23,Siemens AG ,M-3001 Sensor module,Electronics,5,122.1,CC-100 Production
+PO-4500748,2026-08-11,Hoffmann Group,M-2001 Screws M8 (100),MRO,2,13.99,CC-100 Production
+PO-4500487,2026-09-19,Hoffmann Group,M-2003 Drill bit set,MRO,10,64.91,CC-200 Maintenance
+PO-4500459,2026-05-07,Würth,M-2002 Safety gloves,MRO,2,4.37,CC-400 Admin
+PO-4500413,2026-03-28,Staples,M-4002 Toner cartridge,Office,2,100.08,CC-200 Maintenance
+PO-4500807,2026-02-26,Siemens AG ,M-1002 Electric motor,Production,10,1074.87,CC-400 Admin
+PO-4500317,2026-08-02,Siemens AG ,M-3001 Sensor module,Electronics,2,132.53,CC-300 IT
+PO-4500203,2026-08-05,Würth AG,M-3002 Cable 50m,Electronics,100,35.94,CC-300 IT
+PO-4500427,2026-03-27,QuickParts Online,M-2002 Safety gloves,MRO,5,4.07,CC-400 Admin
+PO-4501011,2026-06-18,Würth,M-3002 Cable 50m,Electronics,5,37.52,CC-100 Production
+PO-4500555,2026-10-08,Conrad Electronic,M-3002 Cable 50m,Electronics,5,39.77,CC-300 IT
+PO-4501115,2026-03-25,Würth AG,M-3002 Cable 50m,Electronics,10,41.12,CC-200 Maintenance
+PO-4500668,2026-06-01,Wuerth AG,M-2001 Screws M8 (100),MRO,2,12.21,CC-100 Production
+PO-4500576,2026-10-20,Würth,M-2003 Drill bit set,MRO,1,65.15,CC-100 Production
+PO-4500300,2026-06-10,HOFFMANN GROUP,M-2002 Safety gloves,MRO,5,4.03,CC-300 IT
+PO-4500096,2026-01-27,Staples,M-4001 Printer paper,Office,2,22.88,CC-200 Maintenance
+PO-4500506,2026-12-03,SIEMENS,M-1001 Hydraulic pump,Production,2,1577.01,CC-300 IT
+PO-4500766,2026-05-08,HOFFMANN GROUP,M-2003 Drill bit set,MRO,2,59.7,CC-300 IT
+PO-4500776,2026-04-03,Siemens AG ,M-3001 Sensor module,Electronics,1,128.1,CC-200 Maintenance
+PO-4500342,2026-07-27,Local Hardware Weiden,M-2001 Screws M8 (100),MRO,5,12.22,CC-300 IT
+PO-4500389,2026-11-19,BOSCH GMBH,M-1001 Hydraulic pump,Production,1,871.26,CC-100 Production
+PO-4500562,2026-07-23,Staples,M-4001 Printer paper,Office,20,22.61,CC-400 Admin
+PO-4500936,2026-02-17,Conrad,M-3001 Sensor module,Electronics,20,133.93,CC-100 Production
+PO-4501098,2026-03-15,Local Hardware Weiden,M-2001 Screws M8 (100),MRO,5,11.75,CC-300 IT
+PO-4500543,2026-10-15,Staples,M-4001 Printer paper,Office,100,19.08,CC-200 Maintenance
+PO-4500692,2026-03-02,conrad electronic,M-3001 Sensor module,Electronics,20,138.93,CC-100 Production
+PO-4500908,2026-01-02,Siemens AG ,M-1002 Electric motor,Production,1,1178.19,CC-300 IT
+PO-4500833,2026-02-26,Siemens AG,M-3001 Sensor module,Electronics,2,140.11,CC-100 Production
+PO-4500566,2026-10-05,SIEMENS,M-1002 Electric motor,Production,2,1257.04,CC-200 Maintenance
+PO-4500637,2026-09-02,Würth,M-2003 Drill bit set,MRO,20,68.69,CC-200 Maintenance
+PO-4501009,2026-02-07,Staples Deutschland,M-4001 Printer paper,Office,10,19.15,CC-300 IT
+PO-4500284,2026-02-03,Bosch,M-1002 Electric motor,Production,1,1361.83,CC-300 IT
+PO-4501093,2026-09-19,Staples Deutschland,M-4001 Printer paper,Office,2,24.17,CC-300 IT
+PO-4500689,2026-01-20,Siemens AG,M-1001 Hydraulic pump,Production,1,902.73,CC-100 Production
+PO-4500768,2026-07-10,Staples,M-4002 Toner cartridge,Office,50,98.07,CC-400 Admin
+PO-4500339,2026-03-10,Quickparts,M-4002 Toner cartridge,Office,5,90.52,CC-300 IT
+PO-4500879,2026-02-01,Quickparts,M-2002 Safety gloves,MRO,50,4.4,CC-400 Admin
+PO-4500592,2026-01-05,Staples,M-4002 Toner cartridge,Office,20,79.12,CC-200 Maintenance
+PO-4500522,2026-04-12,Siemens AG ,M-1002 Electric motor,Production,1,1164.7,CC-400 Admin
+PO-4500428,2026-02-20,SIEMENS,M-3001 Sensor module,Electronics,1,125.52,CC-200 Maintenance
+PO-4500348,2026-04-23,Wuerth AG,M-2003 Drill bit set,MRO,100,56.49,CC-400 Admin
+PO-4501149,2026-10-13,Staples,M-4001 Printer paper,Office,2,32.65,CC-200 Maintenance
+PO-4500434,2026-05-05,Siemens AG ,M-1002 Electric motor,Production,1,1029.75,CC-200 Maintenance
+PO-4500545,2026-10-18,Siemens AG,M-1001 Hydraulic pump,Production,1,976.2,CC-200 Maintenance
+PO-4501145,2026-02-19,Hoffmann Group,M-2001 Screws M8 (100),MRO,10,14.03,CC-400 Admin
+PO-4500301,2026-07-09,Siemens AG ,M-3001 Sensor module,Electronics,1,148.0,CC-100 Production
+PO-4500617,2026-08-22,Siemens AG ,M-1001 Hydraulic pump,Production,1,925.62,CC-300 IT
+PO-4501084,2026-10-04,Conrad Electronic,M-3001 Sensor module,Electronics,5,155.31,CC-300 IT
+PO-4500602,2026-09-01,Quickparts,M-2002 Safety gloves,MRO,1,4.77,CC-300 IT
+PO-4501072,2026-04-02,SIEMENS,M-1002 Electric motor,Production,1,1328.07,CC-100 Production
+PO-4500914,2026-02-14,Siemens AG,M-1001 Hydraulic pump,Production,1,956.83,CC-100 Production
+PO-4501003,2026-04-05,Conrad,M-3002 Cable 50m,Electronics,2,39.24,CC-300 IT
+PO-4500202,2026-10-15,Local Hardware Weiden,M-2001 Screws M8 (100),MRO,1,14.02,CC-100 Production
+PO-4500309,2026-07-25,Siemens AG,M-3001 Sensor module,Electronics,5,134.49,CC-200 Maintenance
+PO-4500707,2026-11-25,Würth,M-2002 Safety gloves,MRO,2,3.61,CC-300 IT
+PO-4500582,2026-04-19,Conrad,M-3002 Cable 50m,Electronics,100,38.47,CC-400 Admin
+PO-4500709,2026-09-07,Staples Deutschland,M-4001 Printer paper,Office,100,23.14,CC-200 Maintenance
+PO-4500294,2026-06-05,QuickParts Online,M-4002 Toner cartridge,Office,10,88.3,CC-200 Maintenance
+PO-4500061,2026-07-30,Local Hardware Weiden,M-2001 Screws M8 (100),MRO,1,11.82,CC-300 IT
+PO-4500255,2026-05-27,Conrad,M-3001 Sensor module,Electronics,100,153.04,CC-200 Maintenance
+PO-4500013,2026-06-11, bosch gmbh,M-1001 Hydraulic pump,Production,2,838.8,CC-300 IT
+PO-4500928,2026-11-27,Staples Deutschland,M-4001 Printer paper,Office,20,22.9,CC-400 Admin
+PO-4500259,2026-09-13,Staples Deutschland,M-4001 Printer paper,Office,5,21.79,CC-200 Maintenance
+PO-4500420,2026-05-30,HOFFMANN GROUP,M-2001 Screws M8 (100),MRO,10,"10,88",CC-400 Admin
+PO-4500293,2026-02-10,Quickparts,M-3001 Sensor module,Electronics,50,133.52,CC-200 Maintenance
+PO-4500749,2026-11-08,Hoffmann Group,M-2003 Drill bit set,MRO,1,73.33,CC-400 Admin
+PO-4500731,2026-06-25,Quickparts,M-4002 Toner cartridge,Office,2,75.8,CC-100 Production
+PO-4500926,2026-02-28,Quickparts,M-4002 Toner cartridge,Office,5,83.59,CC-300 IT
+PO-4500058,2026-07-06,Conrad Electronic,M-3002 Cable 50m,Electronics,1,,CC-300 IT
+PO-4500995,2026-01-07,Local Hardware Weiden,M-2001 Screws M8 (100),MRO,10,10.71,CC-400 Admin
+PO-4500860,2026-07-24,Quickparts,M-4002 Toner cartridge,Office,1,88.5,CC-200 Maintenance
+PO-4500072,2026-01-01,WÜRTH,M-2003 Drill bit set,MRO,1,60.8,CC-300 IT
+PO-4501150,2026-07-19,Staples,M-4001 Printer paper,Office,10,19.09,CC-100 Production
+PO-4500541,2026-12-06, bosch gmbh,M-1002 Electric motor,Production,1,1099.38,CC-100 Production
+PO-4500098,2026-02-28,Wuerth AG,M-2001 Screws M8 (100),MRO,50,13.99,CC-400 Admin
+PO-4500738,2026-04-30,Hoffmann Group,M-2001 Screws M8 (100),MRO,2,"12,36",CC-300 IT
+PO-4500858,2026-05-29,Staples,M-4001 Printer paper,Office,20,23.54,CC-200 Maintenance
+PO-4500601,2026-01-19,Wuerth AG,M-3002 Cable 50m,Electronics,2,39.76,CC-300 IT
+PO-4500596,2026-12-06,SIEMENS,M-1002 Electric motor,Production,1,1180.52,CC-300 IT
+PO-4501140,2026-10-31,Local Hardware Weiden,M-2003 Drill bit set,MRO,50,"65,14",CC-400 Admin
+PO-4500483,2026-10-19,SIEMENS,M-3001 Sensor module,Electronics,5,121.16,CC-300 IT
+PO-4500122,2026-06-05,Würth AG,M-2001 Screws M8 (100),MRO,100,12.23,CC-200 Maintenance
+PO-4500133,2026-08-10,Staples,M-4001 Printer paper,Office,2,21.07,CC-300 IT
+PO-4500977,2026-07-30,Quickparts,M-2002 Safety gloves,MRO,5,4.15,CC-100 Production
+PO-4500163,2026-03-22,Staples Deutschland,M-4001 Printer paper,Office,2,20.34,CC-400 Admin
+PO-4501086,2026-10-07,conrad electronic,M-3001 Sensor module,Electronics,1,199.23,CC-300 IT
+PO-4501065,2026-11-13,Bosch GmbH,M-1002 Electric motor,Production,1,1289.58,
+PO-4500236,2026-10-13,conrad electronic,M-3001 Sensor module,Electronics,5,159.71,CC-400 Admin
+PO-4500735,2026-10-04,Staples Deutschland,M-4001 Printer paper,Office,2,21.16,CC-400 Admin
+PO-4500514,2026-10-02,Staples,M-4001 Printer paper,Office,2,23.92,CC-200 Maintenance
+PO-4500765,2026-05-01,HOFFMANN GROUP,M-2002 Safety gloves,MRO,50,4.6,CC-200 Maintenance
+PO-4500034,2026-08-28,Würth AG,M-3002 Cable 50m,Electronics,20,33.91,CC-100 Production
+PO-4500046,2026-04-15,Quickparts,M-4002 Toner cartridge,Office,10,78.84,CC-200 Maintenance
+PO-4500878,2026-07-01,Siemens AG ,M-1001 Hydraulic pump,Production,1,840.18,CC-300 IT
+PO-4500569,2026-08-18,Staples Deutschland,M-4002 Toner cartridge,Office,10,93.81,CC-200 Maintenance
+PO-4500661,2026-05-31,Würth,M-2003 Drill bit set,MRO,10,69.43,CC-200 Maintenance
+PO-4500426,2026-07-04,QuickParts Online,M-4002 Toner cartridge,Office,5,89.65,CC-100 Production
+PO-4500972,2026-01-06,Local Hardware Weiden,M-2003 Drill bit set,MRO,5,60.57,CC-100 Production
+PO-4500609,2026-08-23,Siemens AG,M-3001 Sensor module,Electronics,2,146.37,CC-300 IT
+PO-4500444,2026-04-06,Local Hardware Weiden,M-2001 Screws M8 (100),MRO,1,10.67,CC-200 Maintenance
+PO-4500132,2026-07-26,Bosch,M-1002 Electric motor,Production,1,1270.93,CC-400 Admin
+PO-4500345,2026-10-21,Würth AG,M-2003 Drill bit set,MRO,5,58.26,CC-300 IT
+PO-4500810,2026-08-13,Bosch GmbH,M-1002 Electric motor,Production,1,1244.49,CC-200 Maintenance
+PO-4500087,2026-08-27,Würth,M-3002 Cable 50m,Electronics,1,39.65,CC-100 Production
+PO-4501046,2026-09-06,Würth AG,M-2002 Safety gloves,MRO,100,4.21,CC-400 Admin
+PO-4500197,2026-11-06,Würth,M-3002 Cable 50m,Electronics,20,40.86,CC-100 Production
+PO-4500432,2026-02-19,Quickparts,M-4002 Toner cartridge,Office,1,76.33,CC-400 Admin
+PO-4500516,2026-01-21,Local Hardware Weiden,M-2003 Drill bit set,MRO,2,67.26,CC-300 IT
+PO-4500549,2026-02-04,SIEMENS,M-1001 Hydraulic pump,Production,1,779.57,CC-300 IT
+PO-4500704,2026-02-05,Wuerth AG,M-2002 Safety gloves,MRO,5,4.66,CC-300 IT
+PO-4500724,2026-07-05,Würth AG,M-2002 Safety gloves,MRO,5,4.56,CC-200 Maintenance
+PO-4500318,2026-12-02,Siemens AG ,M-1001 Hydraulic pump,Production,1,806.01,CC-200 Maintenance
+PO-4500654,2026-09-10,Siemens AG,M-1002 Electric motor,Production,1,1199.35,CC-400 Admin
+PO-4500313,2026-06-20, bosch gmbh,M-1001 Hydraulic pump,Production,1,858.19,CC-400 Admin
+PO-4500233,2026-06-25,Staples Deutschland,M-4001 Printer paper,Office,50,18.98,CC-200 Maintenance
+PO-4500792,2026-02-12,Siemens AG,M-1001 Hydraulic pump,Production,2,739.74,CC-300 IT
+PO-4500553,2026-01-18,Staples,M-4001 Printer paper,Office,100,24.57,CC-100 Production
+PO-4500712,2026-10-10,Conrad,M-3002 Cable 50m,Electronics,10,34.32,CC-400 Admin
+PO-4500350,2026-12-07,QuickParts Online,M-4002 Toner cartridge,Office,10,82.45,CC-200 Maintenance
+PO-4501109,2026-03-11,SIEMENS,M-3001 Sensor module,Electronics,1,144.16,CC-200 Maintenance
+PO-4501176,2026-01-22,Staples,M-4002 Toner cartridge,Office,5,84.16,CC-100 Production
+PO-4500231,2026-10-11,QuickParts Online,M-4002 Toner cartridge,Office,100,81.62,CC-400 Admin
+PO-4500371,2026-06-26,Quickparts,M-4002 Toner cartridge,Office,50,78.77,CC-300 IT
+PO-4501078,2026-06-06,Staples Deutschland,M-4001 Printer paper,Office,50,"24,89",CC-300 IT
+PO-4500817,2026-06-09,Staples,M-4001 Printer paper,Office,5,21.32,CC-200 Maintenance
+PO-4501113,2026-07-05,Local Hardware Weiden,M-2003 Drill bit set,MRO,5,65.34,CC-300 IT
+PO-4500780,2026-10-18,Staples Deutschland,M-4001 Printer paper,Office,5,22.62,CC-400 Admin
+PO-4500676,2026-03-21,Hoffmann Group,M-2003 Drill bit set,MRO,2,64.85,CC-200 Maintenance
+PO-4500417,2026-01-04,Staples,M-4001 Printer paper,Office,5,19.68,CC-300 IT
+PO-4500387,2026-03-28,Local Hardware Weiden,M-2001 Screws M8 (100),MRO,2,11.57,CC-400 Admin
+PO-4500579,2026-07-10,Siemens AG,M-1001 Hydraulic pump,Production,1,788.75,CC-300 IT
+PO-4500535,2026-10-30,QuickParts Online,M-3001 Sensor module,Electronics,50,155.92,CC-300 IT
+PO-4500691,2026-11-19,Würth,M-2003 Drill bit set,MRO,10,69.61,CC-400 Admin
+PO-4501068,2026-06-14,Quickparts,M-2002 Safety gloves,MRO,10,4.8,CC-300 IT
+PO-4500014,2026-10-18,Siemens AG ,M-1002 Electric motor,Production,1,1091.88,CC-300 IT
+PO-4501049,2026-01-17,HOFFMANN GROUP,M-2003 Drill bit set,MRO,50,58.49,CC-100 Production
+PO-4500909,2026-09-13,Siemens AG ,M-1001 Hydraulic pump,Production,1,962.98,CC-100 Production
+PO-4500910,2026-12-04,Staples,M-4001 Printer paper,Office,1,19.5,CC-400 Admin
+PO-4500693,2026-02-07,SIEMENS,M-1002 Electric motor,Production,1,"1310,04",CC-100 Production
+PO-4500700,2026-04-24,Staples,M-4002 Toner cartridge,Office,1,89.19,CC-200 Maintenance
+PO-4500149,2026-06-26,Hoffmann,M-2001 Screws M8 (100),MRO,5,12.62,CC-400 Admin
+PO-4500574,2026-10-29,conrad electronic,M-3002 Cable 50m,Electronics,1,40.78,CC-100 Production
+PO-4500280,2026-02-28,QuickParts Online,M-3001 Sensor module,Electronics,50,137.37,
+PO-4500784,2026-09-19,Würth,M-2003 Drill bit set,MRO,100,68.75,CC-400 Admin
+PO-4500715,2026-11-11,Staples Deutschland,M-4002 Toner cartridge,Office,20,92.15,CC-200 Maintenance
+PO-4501144,2026-04-02, bosch gmbh,M-1002 Electric motor,Production,1,1171.86,
+PO-4500966,2026-10-26,Würth AG,M-3002 Cable 50m,Electronics,5,33.65,CC-400 Admin
+PO-4501073,2026-03-17,SIEMENS,M-1002 Electric motor,Production,1,1321.33,CC-200 Maintenance
+PO-4500315,2026-06-03,HOFFMANN GROUP,M-2001 Screws M8 (100),MRO,2,11.53,CC-300 IT
+PO-4500179,2026-01-20,SIEMENS,M-1002 Electric motor,Production,1,1184.97,CC-400 Admin
+PO-4500527,2026-07-30,Quickparts,M-2002 Safety gloves,MRO,2,3.71,CC-100 Production
+PO-4500913,2026-06-28,Würth AG,M-2001 Screws M8 (100),MRO,20,13.86,CC-200 Maintenance
+PO-4500367,2026-01-29,Staples Deutschland,M-4002 Toner cartridge,Office,5,95.61,CC-300 IT
+PO-4500593,2026-04-25,Local Hardware Weiden,M-2001 Screws M8 (100),MRO,1,10.72,CC-300 IT
+PO-4501124,2026-11-05,BOSCH GMBH,M-1001 Hydraulic pump,Production,1,884.2,CC-200 Maintenance
+PO-4500870,2026-11-15,QuickParts Online,M-4002 Toner cartridge,Office,5,95.34,CC-100 Production
+PO-4501039,2026-03-18, bosch gmbh,M-1001 Hydraulic pump,Production,1,953.57,CC-400 Admin
+PO-4501110,2026-11-22,SIEMENS,M-1001 Hydraulic pump,Production,5,746.43,CC-100 Production
+PO-4500637,2026-09-02,Würth,M-2003 Drill bit set,MRO,20,68.69,CC-200 Maintenance
+PO-4500204,2026-09-17,Wuerth AG,M-2003 Drill bit set,MRO,5,73.79,CC-200 Maintenance
+PO-4500471,2026-02-09,Siemens AG,M-1002 Electric motor,Production,5,1083.13,CC-200 Maintenance
+PO-4500285,2026-11-23,Local Hardware Weiden,M-2001 Screws M8 (100),MRO,5,14.1,CC-300 IT
+PO-4500818,2026-11-23,Bosch,M-1001 Hydraulic pump,Production,1,875.65,CC-200 Maintenance
+PO-4500344,2026-07-16,Conrad Electronic,M-3001 Sensor module,Electronics,5,223.38,CC-400 Admin
+PO-4500587,2026-03-05,QuickParts Online,M-4002 Toner cartridge,Office,1,94.56,CC-200 Maintenance
+PO-4500681,2026-11-13,Siemens AG ,M-3001 Sensor module,Electronics,10,129.84,CC-400 Admin
+PO-4501083,2026-10-15,Würth AG,M-2003 Drill bit set,MRO,5,63.97,CC-300 IT
+PO-4500009,2026-02-21,Hoffmann,M-2003 Drill bit set,MRO,5,61.18,CC-300 IT
+PO-4500891,2026-03-25,Wuerth AG,M-3002 Cable 50m,Electronics,1,34.28,CC-200 Maintenance
+PO-4500710,2026-03-13,BOSCH GMBH,M-1002 Electric motor,Production,1,1053.8,CC-300 IT
+PO-4500214,2026-10-31,Conrad,M-3002 Cable 50m,Electronics,1,39.35,CC-300 IT
+PO-4501112,2026-06-11,Siemens AG ,M-1002 Electric motor,Production,1,1336.43,CC-300 IT
+PO-4500874,2026-11-29,SIEMENS,M-1001 Hydraulic pump,Production,1,923.16,CC-200 Maintenance
+PO-4500595,2026-09-24,HOFFMANN GROUP,M-2002 Safety gloves,MRO,10,4.54,CC-400 Admin
+PO-4500783,2026-11-07,Siemens AG,M-1001 Hydraulic pump,Production,1,831.69,CC-200 Maintenance
+PO-4500440,2026-11-09,Quickparts,M-4002 Toner cartridge,Office,20,94.93,CC-100 Production
+PO-4500199,2026-02-18,Staples,M-4001 Printer paper,Office,20,22.03,CC-400 Admin
+PO-4500546,2026-10-17,QuickParts Online,M-3001 Sensor module,Electronics,20,135.64,CC-400 Admin
+PO-4500439,2026-02-28,SIEMENS,M-3001 Sensor module,Electronics,2,123.18,CC-400 Admin
+PO-4500565,2026-05-18,Staples Deutschland,M-4001 Printer paper,Office,20,24.5,CC-200 Maintenance
+PO-4500435,2026-08-07,Staples,M-4002 Toner cartridge,Office,10,81.82,CC-200 Maintenance
+PO-4500616,2026-06-06,BOSCH GMBH,M-1002 Electric motor,Production,1,1351.51,CC-100 Production
+PO-4500493,2026-05-20,Siemens AG ,M-1001 Hydraulic pump,Production,10,757.39,CC-100 Production
+PO-4501071,2026-02-03,Staples Deutschland,M-4001 Printer paper,Office,1,"19,16",CC-400 Admin
+PO-4500194,2026-07-25, bosch gmbh,M-1001 Hydraulic pump,Production,2,817.36,CC-100 Production
+PO-4500951,2026-08-27,Local Hardware Weiden,M-2003 Drill bit set,MRO,5,56.51,CC-200 Maintenance
+PO-4500521,2026-11-27,Würth AG,M-3002 Cable 50m,Electronics,20,36.3,CC-300 IT
+PO-4500538,2026-11-11,QuickParts Online,M-4002 Toner cartridge,Office,10,153.14,CC-200 Maintenance
+PO-4500288,2026-02-14,Staples Deutschland,M-4002 Toner cartridge,Office,10,84.43,CC-300 IT
+PO-4501139,2026-08-06,conrad electronic,M-3002 Cable 50m,Electronics,2,33.6,CC-400 Admin
+PO-4500223,2026-04-24,WÜRTH,M-3002 Cable 50m,Electronics,50,37.14,CC-200 Maintenance
+PO-4500245,2026-03-26,Local Hardware Weiden,M-2001 Screws M8 (100),MRO,100,10.92,CC-100 Production
+PO-4500229,2026-06-08,SIEMENS,M-1001 Hydraulic pump,Production,1,967.85,CC-400 Admin
+PO-4500985,2026-12-03,Staples,M-4001 Printer paper,Office,2,19.08,CC-100 Production
+PO-4500447,2026-09-16,HOFFMANN GROUP,M-2002 Safety gloves,MRO,50,4.1,CC-400 Admin
+PO-4500134,2026-10-22,Bosch GmbH,M-1001 Hydraulic pump,Production,2,928.89,CC-300 IT
+PO-4500442,2026-05-03,SIEMENS,M-1002 Electric motor,Production,1,1260.51,CC-100 Production
+PO-4500332,2026-01-27,Bosch GmbH,M-1001 Hydraulic pump,Production,1,951.18,CC-400 Admin
+PO-4500127,2026-11-01,SIEMENS,M-1001 Hydraulic pump,Production,1,961.22,CC-300 IT
+PO-4500872,2026-01-05,Hoffmann Group,M-2003 Drill bit set,MRO,20,64.21,CC-400 Admin
+PO-4501004,2026-05-22,Staples,M-4001 Printer paper,Office,1,19.45,CC-300 IT
+PO-4500437,2026-08-08, bosch gmbh,M-1001 Hydraulic pump,Production,1,926.48,CC-100 Production
+PO-4500248,2026-08-14,Quickparts,M-3001 Sensor module,Electronics,10,153.18,CC-300 IT
+PO-4500603,2026-04-03,Local Hardware Weiden,M-2001 Screws M8 (100),MRO,50,12.25,CC-100 Production
+PO-4500213,2026-09-20,Staples Deutschland,M-4001 Printer paper,Office,20,19.64,CC-300 IT
+PO-4501032,2026-01-09, bosch gmbh,M-1002 Electric motor,Production,1,1208.4,CC-100 Production
+PO-4500981,2026-10-04,Staples,M-4001 Printer paper,Office,1,23.75,CC-100 Production
+PO-4500939,2026-09-25,Siemens AG,M-1001 Hydraulic pump,Production,1,912.66,CC-100 Production
+PO-4500754,2026-09-23,Würth AG,M-3002 Cable 50m,Electronics,10,35.85,CC-100 Production
+PO-4501081,2026-03-31,QuickParts Online,M-4002 Toner cartridge,Office,10,99.87,CC-200 Maintenance
+PO-4500827,2026-06-28,Quickparts,M-2002 Safety gloves,MRO,2,4.45,CC-400 Admin
+PO-4501188,2026-05-01,WÜRTH,M-2003 Drill bit set,MRO,10,64.1,CC-200 Maintenance
+PO-4500903,2026-03-25,Würth AG,M-2003 Drill bit set,MRO,10,"66,61",CC-100 Production
+PO-4501154,2026-11-17,Quickparts,M-3001 Sensor module,Electronics,1,150.55,CC-400 Admin
+PO-4500635,2026-11-15,SIEMENS,M-3001 Sensor module,Electronics,2,122.3,CC-100 Production
+PO-4500347,2026-06-09,HOFFMANN GROUP,M-2001 Screws M8 (100),MRO,1,11.89,CC-100 Production
+PO-4500755,2026-10-14,Bosch,M-1002 Electric motor,Production,1,1277.81,CC-300 IT
+PO-4500438,2026-02-02,Würth AG,M-2002 Safety gloves,MRO,2,4.39,CC-200 Maintenance
+PO-4500359,2026-07-13,SIEMENS,M-3001 Sensor module,Electronics,20,"124,87",CC-100 Production
+PO-4500518,2026-03-31,Würth AG,M-2003 Drill bit set,MRO,50,55.66,CC-400 Admin
+PO-4500820,2026-05-22,Würth AG,M-3002 Cable 50m,Electronics,2,79.62,CC-400 Admin
+PO-4500645,2026-06-14,Wuerth AG,M-2001 Screws M8 (100),MRO,5,13.98,CC-300 IT
+PO-4500310,2026-07-17,Quickparts,M-3001 Sensor module,Electronics,1,150.39,CC-300 IT
+PO-4500734,2026-09-30,Staples Deutschland,M-4001 Printer paper,Office,2,21.66,CC-100 Production
+PO-4500354,2026-08-21,QuickParts Online,M-4002 Toner cartridge,Office,100,97.83,CC-400 Admin
+PO-4500366,2026-07-25, bosch gmbh,M-1001 Hydraulic pump,Production,1,840.48,CC-200 Maintenance
+PO-4500496,2026-10-21,HOFFMANN GROUP,M-2001 Screws M8 (100),MRO,20,13.37,CC-100 Production
+PO-4501121,2026-02-27,Bosch GmbH,M-1002 Electric motor,Production,1,1195.56,CC-100 Production
+PO-4500396,2026-02-11,Local Hardware Weiden,M-2003 Drill bit set,MRO,5,58.22,CC-100 Production
+PO-4501010,2026-03-18,Staples Deutschland,M-4001 Printer paper,Office,1,22.29,CC-100 Production
+PO-4500955,2026-05-25,Staples,M-4001 Printer paper,Office,1,21.99,CC-200 Maintenance
+PO-4500510,2026-07-21,Siemens AG,M-1002 Electric motor,Production,1,1063.4,CC-100 Production
+PO-4500220,2026-07-27,Würth AG,M-3002 Cable 50m,Electronics,20,43.54,CC-300 IT
+PO-4500786,2026-10-20,SIEMENS,M-3001 Sensor module,Electronics,5,149.42,CC-100 Production
+PO-4500405,2026-08-19,Conrad,M-3001 Sensor module,Electronics,20,133.08,CC-200 Maintenance
+PO-4500105,2026-11-30,Conrad,M-3002 Cable 50m,Electronics,10,40.19,CC-400 Admin
+PO-4500763,2026-06-25,Bosch GmbH,M-1002 Electric motor,Production,1,1035.63,CC-200 Maintenance
+PO-4500262,2026-08-29,Siemens AG,M-1002 Electric motor,Production,10,1379.9,CC-400 Admin
+PO-4500811,2026-04-22,SIEMENS,M-1002 Electric motor,Production,2,1891.15,CC-400 Admin
+PO-4500682,2026-06-27,Staples,M-4002 Toner cartridge,Office,20,84.33,CC-200 Maintenance
+PO-4501182,2026-08-14,Würth,M-2001 Screws M8 (100),MRO,1,11.2,CC-300 IT
+PO-4500904,2026-02-13, bosch gmbh,M-1002 Electric motor,Production,1,1312.24,CC-200 Maintenance
+PO-4501164,2026-05-20,Siemens AG,M-1002 Electric motor,Production,1,1024.21,CC-400 Admin
+PO-4500979,2026-09-27,SIEMENS,M-1002 Electric motor,Production,1,1282.06,CC-400 Admin
+PO-4500557,2026-04-16,Wuerth AG,M-2001 Screws M8 (100),MRO,2,12.02,CC-400 Admin
+PO-4500196,2026-11-21,Siemens AG ,M-1002 Electric motor,Production,1,1329.03,CC-300 IT
+PO-4500323,2026-09-02,Quickparts,M-4002 Toner cartridge,Office,5,95.55,CC-300 IT
+PO-4500969,2026-07-15,Würth,M-3002 Cable 50m,Electronics,2,34.4,CC-400 Admin
+PO-4501142,2026-05-09,Hoffmann,M-2001 Screws M8 (100),MRO,1,14.35,CC-400 Admin
+PO-4501067,2026-02-28,HOFFMANN GROUP,M-2001 Screws M8 (100),MRO,5,13.78,CC-400 Admin
+PO-4500464,2026-09-11,Hoffmann,M-2002 Safety gloves,MRO,5,3.72,CC-300 IT
+PO-4500963,2026-03-13,Staples Deutschland,M-4001 Printer paper,Office,50,,CC-200 Maintenance
+PO-4500534,2026-03-30,Wuerth AG,M-3002 Cable 50m,Electronics,5,33.32,CC-200 Maintenance
+PO-4500744,2026-05-10,Quickparts,M-3001 Sensor module,Electronics,20,151.13,CC-300 IT
+PO-4500916,2026-02-17,Staples,M-4001 Printer paper,Office,10,24.26,CC-300 IT
+PO-4500932,2026-06-23,Hoffmann,M-2001 Screws M8 (100),MRO,5,11.0,CC-200 Maintenance
+PO-4500304,2026-06-10,Hoffmann Group,M-2001 Screws M8 (100),MRO,1,14.08,CC-200 Maintenance
+PO-4501084,2026-10-04,Conrad Electronic,M-3001 Sensor module,Electronics,5,155.31,CC-300 IT
+PO-4500631,2026-02-21,SIEMENS,M-1002 Electric motor,Production,1,1242.54,CC-200 Maintenance
+PO-4500863,2026-08-05,SIEMENS,M-1002 Electric motor,Production,1,1097.47,CC-300 IT
+PO-4500362,2026-10-06,Würth,M-2003 Drill bit set,MRO,5,68.22,CC-400 Admin
+PO-4500795,2026-12-06,Staples,M-4002 Toner cartridge,Office,2,140.41,CC-300 IT
+PO-4500173,2026-06-01,WÜRTH,M-2003 Drill bit set,MRO,5,67.45,CC-100 Production
+PO-4501051,2026-06-01,HOFFMANN GROUP,M-2001 Screws M8 (100),MRO,5,10.67,CC-200 Maintenance
+PO-4500962,2026-02-25,Würth,M-2003 Drill bit set,MRO,10,66.92,
+PO-4500489,2026-02-14,Conrad,M-3002 Cable 50m,Electronics,20,41.64,CC-100 Production
+PO-4500130,2026-11-28,Conrad Electronic,M-3002 Cable 50m,Electronics,5,33.9,CC-300 IT
+PO-4500124,2026-10-29,Staples,M-4001 Printer paper,Office,2,20.64,CC-300 IT
+PO-4501091,2026-05-23,Staples Deutschland,M-4002 Toner cartridge,Office,100,76.13,CC-100 Production
+PO-4500532,2026-04-30,Staples Deutschland,M-4001 Printer paper,Office,2,23.19,CC-100 Production
+PO-4501131,2026-02-27,Quickparts,M-2002 Safety gloves,MRO,5,3.83,CC-100 Production
+PO-4500684,2026-05-25,Würth AG,M-3002 Cable 50m,Electronics,2,37.47,CC-300 IT
+PO-4500139,2026-03-01, bosch gmbh,M-1002 Electric motor,Production,1,1340.4,CC-100 Production
+PO-4500513,2026-02-24,Local Hardware Weiden,M-2001 Screws M8 (100),MRO,5,11.81,CC-400 Admin
+PO-4500621,2026-01-20,Quickparts,M-3001 Sensor module,Electronics,20,130.3,CC-300 IT
+PO-4500829,2026-05-15,Staples,M-4002 Toner cartridge,Office,1,97.61,CC-400 Admin
+PO-4500808,2026-09-09,Staples Deutschland,M-4001 Printer paper,Office,5,24.82,CC-300 IT
+PO-4500803,2026-10-15,Quickparts,M-4002 Toner cartridge,Office,20,87.67,CC-400 Admin
+PO-4500876,2026-08-23,Würth AG,M-2001 Screws M8 (100),MRO,20,11.58,CC-100 Production
+PO-4500989,2026-05-01,Conrad,M-3001 Sensor module,Electronics,20,137.89,CC-200 Maintenance
+PO-4500927,2026-04-10,Conrad,M-3002 Cable 50m,Electronics,50,40.15,CC-300 IT
+PO-4500760,2026-05-13,Staples Deutschland,M-4001 Printer paper,Office,2,"22,44",CC-400 Admin
+PO-4500357,2026-10-05,Würth AG,M-3002 Cable 50m,Electronics,10,33.06,CC-100 Production
+PO-4500650,2026-12-02,Local Hardware Weiden,M-2003 Drill bit set,MRO,50,"58,36",CC-300 IT
+PO-4500653,2026-05-30,Siemens AG ,M-3001 Sensor module,Electronics,10,152.17,CC-300 IT
+PO-4500043,2026-09-18,Staples Deutschland,M-4002 Toner cartridge,Office,2,83.95,CC-200 Maintenance
+PO-4501025,2026-06-07,Local Hardware Weiden,M-2001 Screws M8 (100),MRO,1,13.52,CC-400 Admin
+PO-4500871,2026-01-31,Conrad,M-3002 Cable 50m,Electronics,2,36.59,CC-200 Maintenance
+PO-4500794,2026-11-17,QuickParts Online,M-2002 Safety gloves,MRO,10,4.68,CC-200 Maintenance
+PO-4500580,2026-09-09,Würth AG,M-2003 Drill bit set,MRO,20,65.78,CC-200 Maintenance
+PO-4500670,2026-05-28,QuickParts Online,M-2002 Safety gloves,MRO,10,3.84,CC-400 Admin
+PO-4500276,2026-03-23,Bosch GmbH,M-1002 Electric motor,Production,1,1243.31,CC-200 Maintenance
+PO-4500094,2026-04-19,SIEMENS,M-1001 Hydraulic pump,Production,1,784.17,CC-300 IT
+PO-4500954,2026-09-01,Staples Deutschland,M-4001 Printer paper,Office,20,36.86,CC-300 IT
+PO-4500282,2026-05-27,Staples,M-4001 Printer paper,Office,2,23.87,CC-200 Maintenance
+PO-4501171,2026-02-02,Wuerth AG,M-3002 Cable 50m,Electronics,2,39.97,CC-400 Admin
+PO-4501178,2026-02-16,Quickparts,M-3001 Sensor module,Electronics,10,148.63,CC-200 Maintenance
+PO-4500422,2026-04-03,QuickParts Online,M-2002 Safety gloves,MRO,1,3.83,CC-400 Admin
+PO-4500526,2026-08-17,Wuerth AG,M-2002 Safety gloves,MRO,2,4.5,CC-100 Production
+PO-4500597,2026-02-02,Local Hardware Weiden,M-2003 Drill bit set,MRO,5,74.69,CC-300 IT
+PO-4500970,2026-09-01,Conrad Electronic,M-3002 Cable 50m,Electronics,1,36.11,CC-200 Maintenance
+PO-4500788,2026-05-19,Local Hardware Weiden,M-2003 Drill bit set,MRO,50,56.92,CC-300 IT
+PO-4500005,2026-06-22,Siemens AG,M-3001 Sensor module,Electronics,10,144.25,CC-100 Production
+PO-4500448,2026-08-16,Würth,M-3002 Cable 50m,Electronics,2,41.62,CC-200 Maintenance
+PO-4500702,2026-02-04,Staples,M-4002 Toner cartridge,Office,1,101.42,CC-100 Production
+PO-4500578,2026-06-19,Siemens AG ,M-1001 Hydraulic pump,Production,1,972.7,CC-200 Maintenance
+PO-4500456,2026-10-03,QuickParts Online,M-3001 Sensor module,Electronics,20,156.57,CC-300 IT
+PO-4500453,2026-02-14,SIEMENS,M-1001 Hydraulic pump,Production,5,797.59,
+PO-4500457,2026-09-21,Würth AG,M-2003 Drill bit set,MRO,1,63.54,CC-200 Maintenance
+PO-4500328,2026-07-22,Quickparts,M-4002 Toner cartridge,Office,1,81.98,CC-200 Maintenance
+PO-4501166,2026-10-04,Quickparts,M-4002 Toner cartridge,Office,1,91.06,CC-200 Maintenance
+PO-4500154,2026-05-16,Conrad,M-3002 Cable 50m,Electronics,1,33.19,CC-400 Admin
+PO-4500550,2026-08-13,Siemens AG ,M-1002 Electric motor,Production,1,1233.46,CC-400 Admin
+PO-4501094,2026-08-07,Conrad,M-3002 Cable 50m,Electronics,1,42.25,CC-400 Admin
+PO-4500798,2026-09-04,QuickParts Online,M-4002 Toner cartridge,Office,5,95.16,CC-100 Production
+PO-4500385,2026-07-14,Wuerth AG,M-2001 Screws M8 (100),MRO,10,13.33,CC-400 Admin
+PO-4500182,2026-11-12,Conrad,M-3002 Cable 50m,Electronics,1,34.53,CC-300 IT
+PO-4500590,2026-03-25,HOFFMANN GROUP,M-2003 Drill bit set,MRO,100,72.24,CC-200 Maintenance
+PO-4501184,2026-03-16,Staples,M-4001 Printer paper,Office,1,20.95,CC-400 Admin
+PO-4501006,2026-05-13,WÜRTH,M-3002 Cable 50m,Electronics,5,42.0,CC-200 Maintenance
+PO-4500038,2026-05-02,BOSCH GMBH,M-1001 Hydraulic pump,Production,1,902.75,CC-400 Admin
+PO-4500402,2026-05-04, bosch gmbh,M-1002 Electric motor,Production,2,"1351,5",CC-300 IT
+PO-4500470,2026-04-30,Würth,M-3002 Cable 50m,Electronics,10,39.15,CC-100 Production
+PO-4500152,2026-01-19,Conrad Electronic,M-3002 Cable 50m,Electronics,20,35.98,CC-300 IT
+PO-4500324,2026-06-25,HOFFMANN GROUP,M-2001 Screws M8 (100),MRO,2,11.1,CC-300 IT
+PO-4500085,2026-06-21,Bosch,M-1002 Electric motor,Production,1,1263.92,CC-100 Production
+PO-4501190,2026-09-09,Hoffmann,M-2003 Drill bit set,MRO,5,55.79,CC-400 Admin
+PO-4500499,2026-05-08,Quickparts,M-4002 Toner cartridge,Office,2,88.72,CC-300 IT
+PO-4501198,2026-10-20,Wuerth AG,M-3002 Cable 50m,Electronics,10,42.43,CC-100 Production
+PO-4500930,2026-06-03,conrad electronic,M-3002 Cable 50m,Electronics,2,32.41,CC-300 IT
+PO-4500380,2026-10-10,Hoffmann,M-2002 Safety gloves,MRO,20,4.0,CC-300 IT
+PO-4500922,2026-04-03,Staples Deutschland,M-4001 Printer paper,Office,2,24.1,CC-300 IT
+PO-4500229,2026-06-08,SIEMENS,M-1001 Hydraulic pump,Production,1,967.85,CC-400 Admin
+PO-4500965,2026-06-12,WÜRTH,M-2002 Safety gloves,MRO,20,4.37,CC-300 IT
+PO-4500109,2026-06-24,Hoffmann,M-2002 Safety gloves,MRO,5,4.4,CC-300 IT
+PO-4500655,2026-04-07,Bosch GmbH,M-1002 Electric motor,Production,1,1278.91,
+PO-4500813,2026-07-20,Siemens AG,M-1002 Electric motor,Production,1,1033.02,CC-400 Admin
+PO-4500505,2026-01-13,Wuerth AG,M-2001 Screws M8 (100),MRO,100,14.09,CC-300 IT
+PO-4500662,2026-09-20,Hoffmann,M-2001 Screws M8 (100),MRO,2,12.22,CC-300 IT
+PO-4501029,2026-10-31,Conrad Electronic,M-3001 Sensor module,Electronics,20,146.58,CC-300 IT
+PO-4500976,2026-11-06,Conrad Electronic,M-3001 Sensor module,Electronics,20,126.82,CC-400 Admin
+PO-4500894,2026-09-08,HOFFMANN GROUP,M-2001 Screws M8 (100),MRO,100,10.93,CC-300 IT
+PO-4500841,2026-10-19,QuickParts Online,M-2002 Safety gloves,MRO,10,3.84,CC-400 Admin
+PO-4500992,2026-06-26,QuickParts Online,M-2002 Safety gloves,MRO,1,4.71,CC-300 IT
+PO-4500950,2026-08-28,Würth AG,M-2001 Screws M8 (100),MRO,10,12.43,CC-400 Admin
+PO-4501158,2026-08-05,Siemens AG ,M-1001 Hydraulic pump,Production,1,873.88,CC-400 Admin
+PO-4500694,2026-02-14,Local Hardware Weiden,M-2003 Drill bit set,MRO,2,"72,18",CC-400 Admin
+PO-4500729,2026-11-07,Hoffmann,M-2003 Drill bit set,MRO,20,63.74,CC-400 Admin
+PO-4500732,2026-02-25,Hoffmann Group,M-2002 Safety gloves,MRO,2,4.03,CC-200 Maintenance
+PO-4500164,2026-08-06,Quickparts,M-3001 Sensor module,Electronics,1,150.83,CC-400 Admin
+PO-4500449,2026-04-23,SIEMENS,M-1002 Electric motor,Production,1,1113.39,CC-100 Production
+PO-4501075,2026-08-04,Staples,M-4002 Toner cartridge,Office,2,89.34,CC-100 Production
+PO-4500696,2026-07-20,Staples,M-4002 Toner cartridge,Office,5,77.17,CC-200 Maintenance
+PO-4500088,2026-10-27,HOFFMANN GROUP,M-2002 Safety gloves,MRO,2,4.44,CC-100 Production
+PO-4501064,2026-09-21,Quickparts,M-3001 Sensor module,Electronics,5,133.61,CC-100 Production
+PO-4500733,2026-11-07,QuickParts Online,M-4002 Toner cartridge,Office,2,"94,22",CC-200 Maintenance
+PO-4501120,2026-03-06,Local Hardware Weiden,M-2001 Screws M8 (100),MRO,2,11.02,CC-200 Maintenance
+PO-4501194,2026-06-06,SIEMENS,M-1001 Hydraulic pump,Production,2,728.45,CC-100 Production
+PO-4500575,2026-10-02,SIEMENS,M-1002 Electric motor,Production,2,1314.47,CC-400 Admin
+PO-4500520,2026-04-24,BOSCH GMBH,M-1001 Hydraulic pump,Production,10,926.19,CC-200 Maintenance
+PO-4501082,2026-06-12,Wuerth AG,M-2002 Safety gloves,MRO,1,4.28,CC-400 Admin
+PO-4500343,2026-04-05,BOSCH GMBH,M-1002 Electric motor,Production,1,1107.27,CC-400 Admin
+PO-4500297,2026-11-18,conrad electronic,M-3002 Cable 50m,Electronics,1,35.48,CC-300 IT
+PO-4500201,2026-02-19,Siemens AG ,M-1002 Electric motor,Production,1,1160.11,CC-300 IT
+PO-4500376,2026-04-08,Conrad Electronic,M-3001 Sensor module,Electronics,2,125.37,CC-300 IT
+PO-4500100,2026-06-09,HOFFMANN GROUP,M-2003 Drill bit set,MRO,1,56.89,CC-400 Admin
+PO-4500614,2026-09-29,Siemens AG,M-1001 Hydraulic pump,Production,1,916.56,CC-100 Production
+PO-4500796,2026-10-04,Staples,M-4001 Printer paper,Office,100,23.12,CC-400 Admin
+PO-4500337,2026-05-29,Staples Deutschland,M-4001 Printer paper,Office,1,20.4,CC-100 Production
+PO-4500180,2026-10-03,Siemens AG,M-1002 Electric motor,Production,1,1358.93,CC-400 Admin
+PO-4501195,2026-11-29,Siemens AG,M-1002 Electric motor,Production,1,1185.07,CC-400 Admin
+PO-4500920,2026-11-06,Staples,M-4002 Toner cartridge,Office,1,76.8,CC-400 Admin
+PO-4500119,2026-10-21,Staples,M-4001 Printer paper,Office,100,24.91,CC-400 Admin
+PO-4500778,2026-03-18,Würth,M-2002 Safety gloves,MRO,5,4.33,CC-100 Production
+PO-4501074,2026-01-12,Quickparts,M-2002 Safety gloves,MRO,10,4.38,CC-400 Admin
+PO-4500135,2026-11-30, bosch gmbh,M-1001 Hydraulic pump,Production,5,943.6,CC-300 IT
+PO-4500486,2026-07-25,QuickParts Online,M-4002 Toner cartridge,Office,10,77.66,CC-200 Maintenance
+PO-4500053,2026-06-25,Wuerth AG,M-2003 Drill bit set,MRO,5,60.11,CC-300 IT
+PO-4500361,2026-04-25,QuickParts Online,M-4002 Toner cartridge,Office,20,80.04,CC-100 Production
+PO-4500260,2026-11-11,Hoffmann,M-2001 Screws M8 (100),MRO,1,11.65,CC-200 Maintenance
+PO-4501043,2026-02-06,Siemens AG,M-1001 Hydraulic pump,Production,1,761.29,CC-400 Admin
+PO-4500958,2026-09-04,Quickparts,M-2002 Safety gloves,MRO,5,4.56,CC-100 Production
+PO-4500330,2026-04-14,Local Hardware Weiden,M-2003 Drill bit set,MRO,1,58.38,CC-300 IT
+PO-4500298,2026-07-27,WÜRTH,M-2003 Drill bit set,MRO,1,56.98,CC-400 Admin
+PO-4500867,2026-02-27,Local Hardware Weiden,M-2001 Screws M8 (100),MRO,5,12.68,CC-200 Maintenance
+PO-4500023,2026-09-29,Conrad Electronic,M-3001 Sensor module,Electronics,10,129.87,CC-300 IT
+PO-4500857,2026-03-20,QuickParts Online,M-3001 Sensor module,Electronics,20,136.39,CC-400 Admin
+PO-4500474,2026-06-03,BOSCH GMBH,M-1002 Electric motor,Production,1,1285.69,CC-400 Admin
+PO-4500283,2026-08-20,Siemens AG,M-1002 Electric motor,Production,2,1243.95,CC-400 Admin
+PO-4501015,2026-08-24,Quickparts,M-4002 Toner cartridge,Office,5,93.03,CC-200 Maintenance
+PO-4500834,2026-01-17,BOSCH GMBH,M-1001 Hydraulic pump,Production,1,759.83,CC-100 Production
+PO-4501183,2026-02-27,SIEMENS,M-1001 Hydraulic pump,Production,1,887.18,CC-400 Admin
+PO-4500775,2026-08-03,HOFFMANN GROUP,M-2001 Screws M8 (100),MRO,20,13.39,CC-300 IT
+PO-4501186,2026-06-08,HOFFMANN GROUP,M-2002 Safety gloves,MRO,2,4.33,CC-300 IT
+PO-4500853,2026-06-03,Staples Deutschland,M-4001 Printer paper,Office,5,22.82,CC-400 Admin
+PO-4500468,2026-05-21,Hoffmann Group,M-2003 Drill bit set,MRO,50,57.92,CC-300 IT
+PO-4500067,2026-06-10,Würth,M-3002 Cable 50m,Electronics,2,43.05,CC-100 Production
+PO-4500452,2026-02-22,Staples Deutschland,M-4001 Printer paper,Office,5,22.34,CC-300 IT
+PO-4501179,2026-09-14,Würth AG,M-2002 Safety gloves,MRO,1,4.04,CC-300 IT
+PO-4500624,2026-11-19,Staples Deutschland,M-4001 Printer paper,Office,5,21.29,CC-300 IT
+PO-4500191,2026-08-04,HOFFMANN GROUP,M-2001 Screws M8 (100),MRO,1,11.68,CC-100 Production
+PO-4500758,2026-03-01,Quickparts,M-4002 Toner cartridge,Office,5,80.49,CC-300 IT
+PO-4500144,2026-11-28,BOSCH GMBH,M-1002 Electric motor,Production,2,1033.45,CC-400 Admin
+PO-4500431,2026-06-25,SIEMENS,M-1002 Electric motor,Production,1,1251.84,CC-200 Maintenance
+PO-4500855,2026-04-27,conrad electronic,M-3002 Cable 50m,Electronics,5,42.41,CC-100 Production
+PO-4500185,2026-03-04,Würth,M-3002 Cable 50m,Electronics,2,33.11,CC-100 Production
+PO-4500584,2026-03-11,Local Hardware Weiden,M-2003 Drill bit set,MRO,1,73.42,CC-200 Maintenance
+PO-4501000,2026-08-17,Conrad,M-3002 Cable 50m,Electronics,10,35.22,CC-200 Maintenance
+PO-4500799,2026-05-14,Staples Deutschland,M-4001 Printer paper,Office,5,19.1,CC-300 IT
+PO-4500479,2026-05-08,HOFFMANN GROUP,M-2002 Safety gloves,MRO,10,4.17,CC-300 IT
+PO-4500533,2026-10-01,QuickParts Online,M-2002 Safety gloves,MRO,20,4.77,CC-200 Maintenance
+PO-4500410,2026-02-14,Siemens AG,M-3001 Sensor module,Electronics,2,137.99,CC-400 Admin
+PO-4500873,2026-12-04,Local Hardware Weiden,M-2003 Drill bit set,MRO,100,72.65,CC-100 Production
+PO-4500558,2026-06-02,QuickParts Online,M-4002 Toner cartridge,Office,5,94.97,CC-100 Production
+PO-4500736,2026-01-23,Quickparts,M-4002 Toner cartridge,Office,10,77.6,CC-200 Maintenance
+PO-4500481,2026-05-03,Würth,M-3002 Cable 50m,Electronics,1,34.75,CC-400 Admin
+PO-4500121,2026-02-07,Siemens AG ,M-1002 Electric motor,Production,5,1025.56,CC-100 Production
+PO-4500090,2026-05-20,Conrad,M-3002 Cable 50m,Electronics,50,33.59,CC-400 Admin
+PO-4500773,2026-11-10,Conrad,M-3002 Cable 50m,Electronics,5,39.41,CC-200 Maintenance
+PO-4500822,2026-09-13,Conrad Electronic,M-3001 Sensor module,Electronics,2,153.33,CC-300 IT
+PO-4500108,2026-06-16,Wuerth AG,M-3002 Cable 50m,Electronics,20,70.39,CC-400 Admin
+PO-4500473,2026-07-16,Hoffmann Group,M-2001 Screws M8 (100),MRO,1,10.8,CC-100 Production
+PO-4501016,2026-07-16,Local Hardware Weiden,M-2001 Screws M8 (100),MRO,20,17.98,CC-300 IT
+PO-4500267,2026-04-13,Hoffmann Group,M-2003 Drill bit set,MRO,2,67.07,CC-300 IT
+PO-4501034,2026-11-24,Staples,M-4001 Printer paper,Office,20,22.89,CC-400 Admin
+PO-4500887,2026-11-23,WÜRTH,M-3002 Cable 50m,Electronics,10,43.2,CC-200 Maintenance
+PO-4500825,2026-07-03,Wuerth AG,M-2002 Safety gloves,MRO,1,3.95,CC-300 IT
+PO-4500250,2026-10-11,Siemens AG,M-1001 Hydraulic pump,Production,5,932.25,CC-100 Production
+PO-4500935,2026-06-04,Staples Deutschland,M-4001 Printer paper,Office,1,22.77,CC-100 Production
+PO-4501031,2026-10-25,Staples Deutschland,M-4002 Toner cartridge,Office,2,101.4,
+PO-4500421,2026-07-21,Hoffmann,M-2002 Safety gloves,MRO,50,"3,83",CC-100 Production
+PO-4500141,2026-10-09,Staples Deutschland,M-4001 Printer paper,Office,1,22.52,CC-300 IT
+PO-4500888,2026-01-14,WÜRTH,M-2002 Safety gloves,MRO,2,4.02,CC-200 Maintenance
+PO-4500467,2026-08-08,Hoffmann Group,M-2001 Screws M8 (100),MRO,1,11.4,CC-200 Maintenance
+PO-4500463,2026-07-03,Bosch GmbH,M-1002 Electric motor,Production,5,1026.62,CC-400 Admin
+PO-4500478,2026-08-08,Bosch,M-1002 Electric motor,Production,1,1126.96,CC-200 Maintenance
+PO-4500106,2026-10-31,Staples,M-4001 Printer paper,Office,10,20.18,CC-300 IT
+PO-4500638,2026-01-31,Siemens AG,M-1002 Electric motor,Production,1,1092.05,CC-100 Production
+PO-4500151,2026-08-31,conrad electronic,M-3002 Cable 50m,Electronics,5,43.42,CC-400 Admin
+PO-4501050,2026-08-27,Hoffmann,M-2003 Drill bit set,MRO,1,63.59,CC-400 Admin
+PO-4500404,2026-02-08,Bosch,M-1001 Hydraulic pump,Production,1,824.25,CC-400 Admin
+PO-4500303,2026-07-16,Würth,M-2001 Screws M8 (100),MRO,50,10.93,CC-200 Maintenance
+PO-4500849,2026-09-19,Siemens AG ,M-1001 Hydraulic pump,Production,1,748.27,CC-200 Maintenance
+PO-4500125,2026-04-17,BOSCH GMBH,M-1001 Hydraulic pump,Production,1,939.54,CC-300 IT
+PO-4500875,2026-09-06,conrad electronic,M-3002 Cable 50m,Electronics,5,40.14,CC-100 Production
+PO-4500349,2026-11-07,Hoffmann,M-2001 Screws M8 (100),MRO,20,11.83,CC-400 Admin
+PO-4500369,2026-09-24,Hoffmann Group,M-2003 Drill bit set,MRO,5,62.74,CC-400 Admin
+PO-4500142,2026-11-19,Staples Deutschland,M-4001 Printer paper,Office,5,21.77,CC-200 Maintenance
+PO-4500774,2026-08-30,Quickparts,M-4002 Toner cartridge,Office,1,91.31,CC-300 IT
+PO-4500022,2026-06-02,Staples Deutschland,M-4002 Toner cartridge,Office,50,76.57,CC-200 Maintenance
+PO-4500889,2026-07-03,Würth AG,M-2002 Safety gloves,MRO,20,4.01,CC-400 Admin
+PO-4500688,2026-08-11,QuickParts Online,M-2002 Safety gloves,MRO,10,3.88,CC-200 Maintenance
+PO-4500683,2026-06-14,Würth,M-2002 Safety gloves,MRO,100,3.73,CC-100 Production
+PO-4500050,2026-08-13,HOFFMANN GROUP,M-2002 Safety gloves,MRO,1,3.71,CC-300 IT
+PO-4500632,2026-01-26,Staples Deutschland,M-4001 Printer paper,Office,1,22.39,CC-200 Maintenance
+PO-4500764,2026-10-21,Staples,M-4001 Printer paper,Office,10,24.98,CC-200 Maintenance
+PO-4501012,2026-07-26,QuickParts Online,M-4002 Toner cartridge,Office,50,80.08,CC-200 Maintenance
+PO-4500647,2026-08-16,conrad electronic,M-3002 Cable 50m,Electronics,5,,CC-400 Admin
+PO-4501187,2026-07-18,Siemens AG,M-1002 Electric motor,Production,10,1098.44,CC-400 Admin
+PO-4500563,2026-07-18,Hoffmann Group,M-2003 Drill bit set,MRO,10,62.03,CC-300 IT
+PO-4501127,2026-10-24,Staples Deutschland,M-4002 Toner cartridge,Office,2,79.39,CC-200 Maintenance
+PO-4501137,2026-07-22,Staples,M-4001 Printer paper,Office,2,24.85,CC-100 Production
+PO-4501167,2026-09-21,Würth,M-3002 Cable 50m,Electronics,5,33.7,CC-200 Maintenance
+PO-4501117,2026-03-09,Staples Deutschland,M-4001 Printer paper,Office,10,22.71,CC-400 Admin
+PO-4500581,2026-08-15,Hoffmann,M-2001 Screws M8 (100),MRO,20,"11,03",CC-300 IT
+PO-4501185,2026-11-07,Siemens AG,M-3001 Sensor module,Electronics,10,211.88,CC-100 Production
+PO-4500027,2026-08-05,Local Hardware Weiden,M-2003 Drill bit set,MRO,50,73.57,CC-200 Maintenance
+PO-4501035,2026-11-09,conrad electronic,M-3002 Cable 50m,Electronics,50,36.81,CC-100 Production
+PO-4501097,2026-08-06,HOFFMANN GROUP,M-2003 Drill bit set,MRO,5,55.49,CC-400 Admin
+PO-4501008,2026-08-09,Staples Deutschland,M-4001 Printer paper,Office,10,24.38,CC-100 Production
+PO-4501100,2026-05-20,SIEMENS,M-1001 Hydraulic pump,Production,1,912.01,CC-200 Maintenance
+PO-4500078,2026-07-16,Conrad,M-3002 Cable 50m,Electronics,20,39.96,CC-400 Admin
+PO-4500721,2026-02-09,WÜRTH,M-3002 Cable 50m,Electronics,100,39.8,CC-400 Admin
+PO-4500386,2026-09-08,Quickparts,M-4002 Toner cartridge,Office,5,94.18,CC-400 Admin
+PO-4501174,2026-08-12,Staples,M-4001 Printer paper,Office,20,"24,13",CC-100 Production
+PO-4500673,2026-04-10,Staples,M-4002 Toner cartridge,Office,1,99.92,CC-400 Admin
+PO-4500895,2026-01-22,Staples,M-4001 Printer paper,Office,20,20.65,CC-300 IT
+PO-4500495,2026-10-18,Staples Deutschland,M-4001 Printer paper,Office,50,22.28,CC-300 IT
+PO-4500823,2026-03-20,Bosch GmbH,M-1001 Hydraulic pump,Production,2,946.38,CC-200 Maintenance
+PO-4500273,2026-12-05,Conrad,M-3001 Sensor module,Electronics,50,142.56,CC-300 IT
+PO-4500588,2026-04-01,SIEMENS,M-3001 Sensor module,Electronics,2,143.45,CC-300 IT
+PO-4500241,2026-06-08,QuickParts Online,M-4002 Toner cartridge,Office,5,186.41,CC-200 Maintenance
+PO-4500311,2026-07-21,SIEMENS,M-1002 Electric motor,Production,1,1110.88,CC-300 IT
+PO-4500054,2026-01-27,QuickParts Online,M-4002 Toner cartridge,Office,2,95.82,CC-400 Admin
+PO-4500945,2026-05-19,QuickParts Online,M-4002 Toner cartridge,Office,5,99.31,CC-300 IT
+PO-4500395,2026-08-24,BOSCH GMBH,M-1002 Electric motor,Production,1,1352.1,CC-200 Maintenance
+PO-4501128,2026-10-03,Hoffmann Group,M-2002 Safety gloves,MRO,2,4.79,CC-100 Production
+PO-4500665,2026-10-20,Quickparts,M-3001 Sensor module,Electronics,5,143.3,CC-300 IT
+PO-4501002,2026-03-03,QuickParts Online,M-2002 Safety gloves,MRO,100,"4,15",CC-200 Maintenance
+PO-4500286,2026-04-13,Staples Deutschland,M-4002 Toner cartridge,Office,5,82.55,CC-200 Maintenance
+PO-4501125,2026-02-16,Local Hardware Weiden,M-2001 Screws M8 (100),MRO,2,11.58,CC-300 IT
+PO-4500156,2026-05-01,Staples,M-4001 Printer paper,Office,5,23.29,CC-200 Maintenance
+PO-4500418,2026-08-09,Wuerth AG,M-3002 Cable 50m,Electronics,100,33.27,CC-300 IT
+PO-4500279,2026-09-29,Staples,M-4001 Printer paper,Office,2,22.59,CC-400 Admin
+PO-4500812,2026-08-26,Würth AG,M-2003 Drill bit set,MRO,10,70.5,CC-300 IT
+PO-4500959,2026-10-30,Conrad,M-3001 Sensor module,Electronics,1,137.49,CC-400 Admin
+PO-4500924,2026-06-29,Wuerth AG,M-3002 Cable 50m,Electronics,5,40.65,CC-100 Production
+PO-4500664,2026-04-02,Local Hardware Weiden,M-2001 Screws M8 (100),MRO,20,10.78,CC-100 Production
+PO-4500379,2026-03-02,Würth,M-2002 Safety gloves,MRO,50,4.53,CC-200 Maintenance
+PO-4500307,2026-11-02, bosch gmbh,M-1001 Hydraulic pump,Production,1,775.88,CC-300 IT
+PO-4500274,2026-08-16,Staples,M-4001 Printer paper,Office,1,21.36,CC-400 Admin
+PO-4500063,2026-04-27,Hoffmann Group,M-2002 Safety gloves,MRO,20,4.6,CC-100 Production
+PO-4500261,2026-02-13,conrad electronic,M-3002 Cable 50m,Electronics,20,42.16,CC-300 IT
+PO-4501106,2026-02-04,Bosch,M-1002 Electric motor,Production,10,1229.81,CC-400 Admin
+PO-4500503,2026-04-13,Quickparts,M-4002 Toner cartridge,Office,1,168.71,CC-300 IT
+PO-4501152,2026-07-13,WÜRTH,M-2003 Drill bit set,MRO,5,62.73,CC-300 IT
+PO-4500482,2026-11-01,Siemens AG,M-1002 Electric motor,Production,1,1114.42,CC-100 Production
+PO-4501162,2026-11-22,Siemens AG,M-3001 Sensor module,Electronics,1,156.9,CC-200 Maintenance
+PO-4501023,2026-09-08,Siemens AG ,M-1002 Electric motor,Production,1,1333.41,CC-100 Production
+PO-4500112,2026-04-24,Staples,M-4001 Printer paper,Office,2,25.12,CC-200 Maintenance
+PO-4500917,2026-08-07,Siemens AG ,M-3001 Sensor module,Electronics,10,151.61,CC-100 Production
+PO-4500925,2026-02-04,Quickparts,M-2002 Safety gloves,MRO,5,4.31,CC-300 IT
+PO-4500253,2026-09-15,SIEMENS,M-1001 Hydraulic pump,Production,1,943.35,CC-200 Maintenance
+PO-4500455,2026-04-16,Local Hardware Weiden,M-2001 Screws M8 (100),MRO,5,13.88,CC-100 Production
+PO-4500002,2026-01-17,Siemens AG,M-1002 Electric motor,Production,1,1283.52,CC-100 Production
+PO-4500757,2026-09-17,Siemens AG,M-1001 Hydraulic pump,Production,1,768.69,CC-100 Production
+PO-4501048,2026-04-10,conrad electronic,M-3001 Sensor module,Electronics,10,147.05,CC-300 IT
+PO-4501134,2026-06-09,Würth,M-2003 Drill bit set,MRO,2,57.36,CC-200 Maintenance
+PO-4500326,2026-04-17,HOFFMANN GROUP,M-2002 Safety gloves,MRO,2,4.29,CC-400 Admin
+PO-4500198,2026-04-27,SIEMENS,M-1002 Electric motor,Production,5,1057.12,CC-300 IT
+PO-4500990,2026-02-13,Staples Deutschland,M-4002 Toner cartridge,Office,5,77.4,CC-200 Maintenance
+PO-4500069,2026-12-07,SIEMENS,M-3001 Sensor module,Electronics,100,134.27,CC-300 IT
+PO-4500648,2026-03-02, bosch gmbh,M-1002 Electric motor,Production,1,1283.37,CC-100 Production
+PO-4500942,2026-06-14,Local Hardware Weiden,M-2003 Drill bit set,MRO,50,61.21,CC-200 Maintenance
+PO-4500680,2026-04-20,Bosch,M-1002 Electric motor,Production,10,1160.79,CC-300 IT
+PO-4500188,2026-03-17,Würth AG,M-2002 Safety gloves,MRO,10,3.72,CC-300 IT
+PO-4500397,2026-09-01,Würth AG,M-3002 Cable 50m,Electronics,5,39.22,CC-100 Production
+PO-4500725,2026-09-04,Würth,M-3002 Cable 50m,Electronics,50,40.72,CC-400 Admin
+PO-4500065,2026-10-02,Quickparts,M-4002 Toner cartridge,Office,2,86.79,CC-100 Production
+PO-4500331,2026-10-28,Wuerth AG,M-2001 Screws M8 (100),MRO,1,11.69,CC-200 Maintenance
+PO-4500116,2026-09-05,Staples,M-4002 Toner cartridge,Office,10,80.86,CC-300 IT
+PO-4500806,2026-05-18,Local Hardware Weiden,M-2003 Drill bit set,MRO,2,59.83,CC-200 Maintenance
+PO-4500364,2026-08-03,Siemens AG ,M-1002 Electric motor,Production,2,1161.28,CC-100 Production
+PO-4500314,2026-03-13,Local Hardware Weiden,M-2001 Screws M8 (100),MRO,5,"12,3",CC-300 IT
+PO-4500129,2026-11-17,HOFFMANN GROUP,M-2002 Safety gloves,MRO,100,4.34,CC-200 Maintenance
+PO-4500441,2026-11-13,Siemens AG,M-3001 Sensor module,Electronics,2,153.87,CC-300 IT
+PO-4500195,2026-02-11,Staples,M-4001 Printer paper,Office,50,20.95,CC-200 Maintenance
+PO-4501159,2026-10-29,Hoffmann Group,M-2003 Drill bit set,MRO,50,67.65,CC-300 IT
+PO-4500136,2026-09-09,Local Hardware Weiden,M-2001 Screws M8 (100),MRO,5,12.54,CC-400 Admin
+PO-4500986,2026-09-16,Würth AG,M-2003 Drill bit set,MRO,2,60.35,CC-300 IT
+PO-4500225,2026-05-12,Wuerth AG,M-2001 Screws M8 (100),MRO,5,10.67,CC-200 Maintenance
+PO-4500003,2026-01-14,Wuerth AG,M-2002 Safety gloves,MRO,1,3.77,CC-400 Admin
+PO-4500564,2026-01-23,WÜRTH,M-3002 Cable 50m,Electronics,2,38.75,CC-400 Admin
+PO-4500703,2026-06-19,Quickparts,M-2002 Safety gloves,MRO,10,4.77,CC-200 Maintenance
+PO-4500243,2026-10-04,HOFFMANN GROUP,M-2003 Drill bit set,MRO,5,58.92,CC-100 Production
+PO-4500076,2026-04-12,QuickParts Online,M-2002 Safety gloves,MRO,5,3.75,CC-100 Production
+PO-4500821,2026-10-25,Würth,M-2002 Safety gloves,MRO,1,4.74,CC-200 Maintenance
+PO-4501101,2026-03-12,QuickParts Online,M-4002 Toner cartridge,Office,20,99.76,CC-200 Maintenance
+PO-4500360,2026-06-28,Staples Deutschland,M-4002 Toner cartridge,Office,1,81.03,CC-200 Maintenance
+PO-4501076,2026-04-29,HOFFMANN GROUP,M-2003 Drill bit set,MRO,1,59.4,CC-300 IT
+PO-4500370,2026-10-30,Wuerth AG,M-2003 Drill bit set,MRO,10,72.93,CC-400 Admin
+PO-4500940,2026-11-01,Hoffmann Group,M-2003 Drill bit set,MRO,2,73.93,CC-300 IT
+PO-4500338,2026-06-21,Local Hardware Weiden,M-2003 Drill bit set,MRO,50,68.29,CC-400 Admin
+PO-4501028,2026-10-22,conrad electronic,M-3001 Sensor module,Electronics,1,139.91,CC-200 Maintenance
+PO-4500007,2026-07-13,Siemens AG,M-1001 Hydraulic pump,Production,1,934.77,CC-300 IT
+PO-4501041,2026-06-21,HOFFMANN GROUP,M-2003 Drill bit set,MRO,1,59.19,CC-400 Admin
+PO-4500859,2026-10-20,HOFFMANN GROUP,M-2001 Screws M8 (100),MRO,5,10.67,CC-100 Production
+PO-4500249,2026-04-13,Wuerth AG,M-3002 Cable 50m,Electronics,50,34.15,CC-300 IT
+PO-4500993,2026-07-24,SIEMENS,M-1002 Electric motor,Production,1,1211.67,CC-300 IT
+PO-4500737,2026-10-22,Staples Deutschland,M-4001 Printer paper,Office,10,23.11,CC-400 Admin
+PO-4500537,2026-04-30,Staples Deutschland,M-4001 Printer paper,Office,100,19.8,CC-100 Production
+PO-4500982,2026-08-29,Quickparts,M-3001 Sensor module,Electronics,1,144.63,CC-400 Admin
+PO-4500957,2026-10-30,Local Hardware Weiden,M-2003 Drill bit set,MRO,10,70.56,CC-200 Maintenance
+PO-4500319,2026-11-19,Siemens AG ,M-1001 Hydraulic pump,Production,1,949.58,CC-400 Admin
+PO-4500057,2026-07-09,Siemens AG ,M-1002 Electric motor,Production,5,1248.03,CC-200 Maintenance
+PO-4500384,2026-10-27,Würth,M-2001 Screws M8 (100),MRO,10,11.48,CC-300 IT
+PO-4500556,2026-12-01,Staples Deutschland,M-4001 Printer paper,Office,5,19.27,
+PO-4500358,2026-04-03,Staples Deutschland,M-4001 Printer paper,Office,20,22.49,CC-400 Admin
+PO-4500531,2026-01-16,SIEMENS,M-1001 Hydraulic pump,Production,1,831.58,CC-100 Production
+PO-4500511,2026-05-14,Conrad,M-3002 Cable 50m,Electronics,2,40.24,CC-400 Admin
+PO-4500547,2026-05-02,Hoffmann,M-2001 Screws M8 (100),MRO,1,13.24,CC-300 IT
+PO-4500801,2026-09-09,Staples,M-4001 Printer paper,Office,2,23.25,CC-300 IT
+PO-4500171,2026-06-17,Würth,M-2001 Screws M8 (100),MRO,10,12.93,CC-200 Maintenance
+PO-4501024,2026-11-29,Staples Deutschland,M-4001 Printer paper,Office,100,21.68,
+PO-4500190,2026-05-02,WÜRTH,M-2001 Screws M8 (100),MRO,20,13.38,CC-100 Production
+PO-4500187,2026-04-16,Würth AG,M-2002 Safety gloves,MRO,2,4.6,CC-200 Maintenance
+PO-4500011,2026-05-06,Siemens AG,M-1002 Electric motor,Production,1,1240.27,CC-400 Admin
+PO-4501061,2026-07-27,Staples Deutschland,M-4001 Printer paper,Office,10,19.85,CC-300 IT
+PO-4500687,2026-04-20,Quickparts,M-2002 Safety gloves,MRO,5,4.61,CC-100 Production
+PO-4500971,2026-07-04,Quickparts,M-4002 Toner cartridge,Office,20,76.3,CC-200 Maintenance
+PO-4500031,2026-06-19,Würth AG,M-2002 Safety gloves,MRO,2,4.06,CC-200 Maintenance
+PO-4500628,2026-07-29,Staples,M-4002 Toner cartridge,Office,1,88.48,CC-200 Maintenance
+PO-4500066,2026-05-16,Bosch GmbH,M-1002 Electric motor,Production,1,1063.15,CC-100 Production
+PO-4500190,2026-05-02,WÜRTH,M-2001 Screws M8 (100),MRO,20,13.38,CC-100 Production
+PO-4500117,2026-07-04,Siemens AG,M-1002 Electric motor,Production,1,1121.08,CC-300 IT
+PO-4500793,2026-07-19,WÜRTH,M-2001 Screws M8 (100),MRO,5,11.5,CC-200 Maintenance
+PO-4501007,2026-04-13,Staples,M-4001 Printer paper,Office,1,22.15,CC-200 Maintenance
+PO-4501059,2026-11-28,Hoffmann Group,M-2001 Screws M8 (100),MRO,5,11.97,CC-100 Production
+PO-4500767,2026-02-10,Würth,M-2001 Screws M8 (100),MRO,5,12.92,CC-100 Production
+PO-4500996,2026-01-22,Würth AG,M-3002 Cable 50m,Electronics,5,43.28,CC-300 IT
+PO-4500701,2026-10-18,Siemens AG,M-1002 Electric motor,Production,10,1073.4,CC-400 Admin
+PO-4500718,2026-04-16,WÜRTH,M-2003 Drill bit set,MRO,2,68.44,CC-400 Admin
+PO-4500049,2026-03-09,SIEMENS,M-1002 Electric motor,Production,1,1173.91,CC-100 Production
+PO-4500215,2026-11-03,Bosch GmbH,M-1001 Hydraulic pump,Production,1,743.95,CC-100 Production
+PO-4500126,2026-10-10,Siemens AG,M-1002 Electric motor,Production,1,1081.02,CC-200 Maintenance
+PO-4500047,2026-11-27,WÜRTH,M-2003 Drill bit set,MRO,5,70.09,CC-400 Admin
+PO-4500257,2026-11-08,Würth,M-2002 Safety gloves,MRO,100,4.05,CC-100 Production
+PO-4500619,2026-04-25,HOFFMANN GROUP,M-2001 Screws M8 (100),MRO,2,21.31,CC-200 Maintenance
+PO-4501155,2026-07-02, bosch gmbh,M-1002 Electric motor,Production,1,1048.86,CC-300 IT
+PO-4500554,2026-02-07,SIEMENS,M-3001 Sensor module,Electronics,20,155.21,CC-200 Maintenance
+PO-4500842,2026-12-07, bosch gmbh,M-1002 Electric motor,Production,1,"1254,07",CC-100 Production
+PO-4500092,2026-10-01,Staples Deutschland,M-4001 Printer paper,Office,20,23.06,CC-400 Admin
+PO-4500983,2026-05-31,SIEMENS,M-3001 Sensor module,Electronics,10,150.56,CC-200 Maintenance
+PO-4500017,2026-03-12,Würth,M-3002 Cable 50m,Electronics,50,33.04,CC-100 Production
+PO-4500781,2026-05-11,SIEMENS,M-1002 Electric motor,Production,1,1375.6,CC-100 Production
+PO-4500406,2026-08-10,QuickParts Online,M-3001 Sensor module,Electronics,2,119.19,CC-400 Admin
+PO-4500881,2026-11-10,BOSCH GMBH,M-1002 Electric motor,Production,1,1043.99,CC-400 Admin
+PO-4500048,2026-11-15,conrad electronic,M-3001 Sensor module,Electronics,5,249.31,CC-100 Production
+PO-4500158,2026-01-15,Local Hardware Weiden,M-2001 Screws M8 (100),MRO,5,11.56,CC-300 IT
+PO-4500974,2026-08-01,SIEMENS,M-1002 Electric motor,Production,1,1113.35,CC-400 Admin
+PO-4500947,2026-01-26,Bosch GmbH,M-1001 Hydraulic pump,Production,1,1261.28,CC-400 Admin
+PO-4500814,2026-05-09,Würth,M-2001 Screws M8 (100),MRO,2,11.61,CC-100 Production
+PO-4500747,2026-11-22,Staples Deutschland,M-4002 Toner cartridge,Office,10,75.85,CC-100 Production
+PO-4500542,2026-03-22,Siemens AG ,M-3001 Sensor module,Electronics,2,151.74,CC-400 Admin
+PO-4500659,2026-03-30,Staples Deutschland,M-4001 Printer paper,Office,2,18.9,CC-100 Production
+PO-4500383,2026-07-31,Conrad Electronic,M-3001 Sensor module,Electronics,1,152.49,CC-200 Maintenance
+PO-4500219,2026-02-09,SIEMENS,M-1001 Hydraulic pump,Production,5,1475.85,CC-400 Admin
+PO-4500071,2026-08-04,Local Hardware Weiden,M-2003 Drill bit set,MRO,2,64.95,CC-200 Maintenance
+PO-4500070,2026-07-29,Bosch,M-1002 Electric motor,Production,1,1366.48,CC-400 Admin
+PO-4500708,2026-06-19,Conrad,M-3001 Sensor module,Electronics,2,148.6,CC-400 Admin
+PO-4500091,2026-07-27,Siemens AG ,M-1001 Hydraulic pump,Production,1,946.22,CC-200 Maintenance
+PO-4500675,2026-05-16,Siemens AG,M-1001 Hydraulic pump,Production,2,768.65,CC-200 Maintenance
+PO-4501005,2026-05-22,Hoffmann Group,M-2003 Drill bit set,MRO,2,59.64,CC-400 Admin
+PO-4500843,2026-09-16,WÜRTH,M-2001 Screws M8 (100),MRO,20,10.86,CC-200 Maintenance
+PO-4500103,2026-02-05,Quickparts,M-4002 Toner cartridge,Office,1,93.37,CC-100 Production
+PO-4500055,2026-03-08,HOFFMANN GROUP,M-2003 Drill bit set,MRO,1,87.67,CC-300 IT
+PO-4500973,2026-12-03,Local Hardware Weiden,M-2001 Screws M8 (100),MRO,50,11.75,CC-200 Maintenance
+PO-4500458,2026-12-02,Conrad Electronic,M-3002 Cable 50m,Electronics,5,35.36,CC-200 Maintenance
+PO-4500615,2026-06-26,Bosch,M-1001 Hydraulic pump,Production,1,755.97,CC-200 Maintenance
+PO-4501153,2026-01-24,Conrad Electronic,M-3001 Sensor module,Electronics,5,196.44,CC-300 IT
+PO-4500128,2026-05-25, bosch gmbh,M-1001 Hydraulic pump,Production,1,867.87,CC-100 Production
+PO-4500669,2026-10-15,Siemens AG,M-3001 Sensor module,Electronics,50,143.88,CC-400 Admin
+PO-4500110,2026-04-08,Staples Deutschland,M-4002 Toner cartridge,Office,2,78.15,CC-200 Maintenance
+PO-4500485,2026-01-31,SIEMENS,M-1001 Hydraulic pump,Production,1,919.08,CC-300 IT
+PO-4500044,2026-05-01,SIEMENS,M-1002 Electric motor,Production,1,1282.66,CC-100 Production
+PO-4500423,2026-02-05,Hoffmann,M-2002 Safety gloves,MRO,5,3.62,CC-400 Admin
+PO-4500594,2026-06-28,Würth,M-2003 Drill bit set,MRO,5,"61,56",CC-300 IT
+PO-4500941,2026-12-04,Staples,M-4001 Printer paper,Office,1,20.86,CC-100 Production
+PO-4501037,2026-04-09,Conrad Electronic,M-3002 Cable 50m,Electronics,20,40.23,CC-100 Production
+PO-4500589,2026-05-13,conrad electronic,M-3001 Sensor module,Electronics,1,145.08,CC-100 Production
+PO-4500454,2026-10-29,WÜRTH,M-2002 Safety gloves,MRO,1,4.53,CC-400 Admin
+PO-4500949,2026-10-01,Würth AG,M-2003 Drill bit set,MRO,5,57.06,CC-400 Admin
+PO-4501030,2026-08-01,Siemens AG,M-1002 Electric motor,Production,2,1156.95,CC-300 IT
+PO-4500161,2026-05-04, bosch gmbh,M-1002 Electric motor,Production,1,1285.64,CC-200 Maintenance
+PO-4500146,2026-07-16,Hoffmann Group,M-2002 Safety gloves,MRO,20,4.23,CC-200 Maintenance
+PO-4501177,2026-06-02,Bosch GmbH,M-1001 Hydraulic pump,Production,1,817.15,CC-400 Admin
+PO-4500475,2026-03-15,Local Hardware Weiden,M-2001 Screws M8 (100),MRO,2,12.89,CC-100 Production
+PO-4500711,2026-09-17,Siemens AG ,M-1002 Electric motor,Production,2,1179.75,CC-100 Production
+PO-4501092,2026-02-14, bosch gmbh,M-1002 Electric motor,Production,1,1281.6,CC-200 Maintenance
+PO-4501079,2026-05-28,Hoffmann Group,M-2002 Safety gloves,MRO,20,4.54,CC-200 Maintenance
+PO-4500290,2026-08-27,Quickparts,M-3001 Sensor module,Electronics,1,124.41,CC-200 Maintenance
+PO-4501040,2026-01-23,Würth AG,M-2001 Screws M8 (100),MRO,1,14.31,CC-300 IT
+PO-4500316,2026-06-03,Quickparts,M-4002 Toner cartridge,Office,1,85.72,CC-100 Production
+PO-4500750,2026-11-02,Würth AG,M-3002 Cable 50m,Electronics,2,42.95,CC-200 Maintenance
+PO-4500840,2026-04-29,Quickparts,M-2002 Safety gloves,MRO,10,"3,7",CC-200 Maintenance
+PO-4500789,2026-04-05,QuickParts Online,M-4002 Toner cartridge,Office,2,80.77,CC-200 Maintenance
+PO-4500469,2026-11-29,Hoffmann Group,M-2003 Drill bit set,MRO,5,72.29,CC-100 Production
+PO-4500099,2026-11-07,Würth AG,M-2003 Drill bit set,MRO,10,70.46,CC-200 Maintenance
+PO-4500227,2026-11-18,Staples,M-4001 Printer paper,Office,10,19.48,CC-200 Maintenance
+PO-4500451,2026-05-18,Staples,M-4002 Toner cartridge,Office,5,92.31,CC-100 Production
+PO-4500382,2026-08-27,QuickParts Online,M-3001 Sensor module,Electronics,2,124.35,CC-400 Admin
+PO-4500569,2026-08-18,Staples Deutschland,M-4002 Toner cartridge,Office,10,93.81,CC-200 Maintenance
+PO-4500462,2026-06-17,Siemens AG ,M-3001 Sensor module,Electronics,2,126.21,CC-100 Production
+PO-4500816,2026-02-18,HOFFMANN GROUP,M-2002 Safety gloves,MRO,2,4.27,CC-200 Maintenance
+PO-4500832,2026-10-10,QuickParts Online,M-2002 Safety gloves,MRO,1,4.53,CC-300 IT
+PO-4501161,2026-06-23,Hoffmann Group,M-2002 Safety gloves,MRO,1,4.48,CC-300 IT
+PO-4500649,2026-10-13,Bosch GmbH,M-1002 Electric motor,Production,1,1041.73,CC-100 Production
+PO-4500278,2026-08-19,Conrad,M-3002 Cable 50m,Electronics,2,32.47,CC-300 IT
+PO-4501123,2026-01-23,Staples Deutschland,M-4001 Printer paper,Office,5,23.61,CC-300 IT
+PO-4500322,2026-02-01,Wuerth AG,M-3002 Cable 50m,Electronics,5,38.42,CC-200 Maintenance
+PO-4500652,2026-02-19,QuickParts Online,M-3001 Sensor module,Electronics,1,133.15,
+PO-4500856,2026-01-22,Conrad,M-3002 Cable 50m,Electronics,2,34.52,CC-200 Maintenance
+PO-4500488,2026-11-21,QuickParts Online,M-4002 Toner cartridge,Office,2,87.26,CC-300 IT
+PO-4501181,2026-04-22,Conrad Electronic,M-3002 Cable 50m,Electronics,2,42.45,CC-100 Production
+PO-4500484,2026-02-07,Staples Deutschland,M-4002 Toner cartridge,Office,2,91.59,CC-100 Production
+PO-4500443,2026-09-19,Hoffmann,M-2001 Screws M8 (100),MRO,50,11.72,CC-400 Admin
+PO-4500504,2026-09-10,Hoffmann Group,M-2002 Safety gloves,MRO,2,4.45,CC-200 Maintenance
+PO-4500640,2026-03-08,Quickparts,M-3001 Sensor module,Electronics,50,210.49,CC-400 Admin
+PO-4500583,2026-09-21,QuickParts Online,M-4002 Toner cartridge,Office,10,84.78,CC-100 Production
+PO-4500944,2026-01-08,Würth AG,M-2001 Screws M8 (100),MRO,10,12.31,CC-200 Maintenance
+PO-4500751,2026-12-03,Staples,M-4001 Printer paper,Office,2,31.82,CC-200 Maintenance
+PO-4500918,2026-05-21,WÜRTH,M-2003 Drill bit set,MRO,5,58.71,CC-400 Admin
+PO-4500577,2026-11-13,HOFFMANN GROUP,M-2001 Screws M8 (100),MRO,10,11.7,CC-400 Admin
+PO-4500674,2026-03-30,Local Hardware Weiden,M-2001 Screws M8 (100),MRO,100,11.52,CC-400 Admin
+PO-4500846,2026-08-20,Würth,M-3002 Cable 50m,Electronics,100,40.22,CC-400 Admin
+PO-4500714,2026-02-16,Hoffmann,M-2001 Screws M8 (100),MRO,5,13.19,CC-300 IT
+PO-4500929,2026-10-02,Local Hardware Weiden,M-2001 Screws M8 (100),MRO,5,11.23,CC-400 Admin
+PO-4500398,2026-08-11,WÜRTH,M-2001 Screws M8 (100),MRO,50,13.39,CC-100 Production
+PO-4500948,2026-04-02, bosch gmbh,M-1001 Hydraulic pump,Production,2,813.15,CC-300 IT
+PO-4500864,2026-12-02,Hoffmann Group,M-2002 Safety gloves,MRO,100,3.87,CC-300 IT
+PO-4500189,2026-03-31,Würth AG,M-2001 Screws M8 (100),MRO,50,"12,98",CC-100 Production
+PO-4501085,2026-09-13,Siemens AG,M-1002 Electric motor,Production,10,1156.94,CC-400 Admin
+PO-4500850,2026-03-21,Siemens AG,M-1002 Electric motor,Production,1,1042.43,CC-300 IT
+PO-4500491,2026-03-25, bosch gmbh,M-1001 Hydraulic pump,Production,1,873.01,CC-300 IT
+PO-4501107,2026-09-01,Würth AG,M-3002 Cable 50m,Electronics,5,42.05,CC-300 IT
+PO-4501070,2026-03-04,Staples,M-4001 Printer paper,Office,10,20.85,CC-300 IT
+PO-4501157,2026-03-28,Bosch GmbH,M-1002 Electric motor,Production,1,1264.32,
+PO-4500123,2026-11-13,BOSCH GMBH,M-1002 Electric motor,Production,2,1366.9,CC-400 Admin
+PO-4500010,2026-07-01,Staples Deutschland,M-4001 Printer paper,Office,2,21.55,CC-300 IT
+PO-4501022,2026-08-23,QuickParts Online,M-2002 Safety gloves,MRO,50,4.68,CC-200 Maintenance
+PO-4500165,2026-09-05,Hoffmann Group,M-2003 Drill bit set,MRO,1,"57,51",CC-200 Maintenance
+PO-4500805,2026-11-17,Hoffmann Group,M-2002 Safety gloves,MRO,50,4.57,CC-300 IT
+PO-4500787,2026-06-10,SIEMENS,M-1002 Electric motor,Production,1,1118.7,CC-300 IT
+PO-4500623,2026-07-14,Bosch GmbH,M-1001 Hydraulic pump,Production,1,725.46,CC-300 IT
+PO-4500102,2026-03-03,Local Hardware Weiden,M-2003 Drill bit set,MRO,1,55.43,CC-300 IT
+PO-4500994,2026-07-19,Staples,M-4001 Printer paper,Office,50,20.99,CC-300 IT
+PO-4500352,2026-03-18,BOSCH GMBH,M-1001 Hydraulic pump,Production,1,842.75,CC-300 IT
+PO-4500374,2026-10-13,QuickParts Online,M-4002 Toner cartridge,Office,5,92.21,CC-400 Admin
+PO-4500572,2026-07-23,Siemens AG ,M-1002 Electric motor,Production,2,1030.53,CC-300 IT
+PO-4500561,2026-03-29,WÜRTH,M-2002 Safety gloves,MRO,5,7.65,CC-100 Production
+PO-4500727,2026-03-24,BOSCH GMBH,M-1001 Hydraulic pump,Production,2,892.74,CC-100 Production
+PO-4500272,2026-11-05,BOSCH GMBH,M-1002 Electric motor,Production,1,1326.79,CC-300 IT
+PO-4500622,2026-01-25,Staples Deutschland,M-4002 Toner cartridge,Office,5,83.94,CC-100 Production
+PO-4500998,2026-05-04,Wuerth AG,M-3002 Cable 50m,Electronics,2,37.07,CC-300 IT
+PO-4500690,2026-10-13,Bosch GmbH,M-1001 Hydraulic pump,Production,1,765.24,CC-200 Maintenance
+PO-4500646,2026-10-09,HOFFMANN GROUP,M-2003 Drill bit set,MRO,5,71.19,CC-400 Admin
+PO-4500240,2026-09-27,Conrad Electronic,M-3001 Sensor module,Electronics,2,120.91,CC-400 Admin
+PO-4501180,2026-03-04,Staples,M-4001 Printer paper,Office,1,21.54,CC-300 IT
+PO-4500077,2026-11-09,Bosch GmbH,M-1001 Hydraulic pump,Production,1,973.84,CC-400 Admin
+PO-4500224,2026-04-10,SIEMENS,M-1002 Electric motor,Production,1,1060.03,CC-300 IT
+PO-4500663,2026-11-16,Staples,M-4002 Toner cartridge,Office,100,85.56,CC-300 IT
+PO-4500643,2026-11-25,Hoffmann,M-2002 Safety gloves,MRO,20,4.47,CC-200 Maintenance
+PO-4500831,2026-12-04,HOFFMANN GROUP,M-2002 Safety gloves,MRO,10,4.18,CC-400 Admin
+PO-4500964,2026-07-19,HOFFMANN GROUP,M-2001 Screws M8 (100),MRO,5,13.03,CC-400 Admin
+PO-4501165,2026-02-09,conrad electronic,M-3002 Cable 50m,Electronics,5,35.66,CC-300 IT
+PO-4500519,2026-02-22,Staples Deutschland,M-4001 Printer paper,Office,50,"22,19",CC-100 Production
+PO-4500933,2026-06-07,conrad electronic,M-3002 Cable 50m,Electronics,2,41.42,CC-300 IT
+PO-4500461,2026-02-17,Staples,M-4001 Printer paper,Office,5,25.2,CC-300 IT
+PO-4500312,2026-04-12,Quickparts,M-4002 Toner cartridge,Office,5,99.55,CC-100 Production
+PO-4500019,2026-08-28,WÜRTH,M-3002 Cable 50m,Electronics,1,35.77,CC-100 Production
+PO-4500192,2026-07-05,Bosch GmbH,M-1002 Electric motor,Production,2,"1290,22",CC-400 Admin
+PO-4500414,2026-09-10,Hoffmann Group,M-2001 Screws M8 (100),MRO,10,"12,8",CC-100 Production
+PO-4501141,2026-07-27,SIEMENS,M-3001 Sensor module,Electronics,10,139.73,
+PO-4501063,2026-05-19,Staples Deutschland,M-4002 Toner cartridge,Office,1,82.05,CC-100 Production
+PO-4500281,2026-03-02,Staples,M-4001 Printer paper,Office,5,21.0,CC-300 IT
+PO-4500500,2026-03-03,HOFFMANN GROUP,M-2003 Drill bit set,MRO,50,74.51,CC-100 Production
+PO-4500329,2026-02-10,Hoffmann,M-2003 Drill bit set,MRO,2,58.23,CC-400 Admin
+PO-4500001,2026-05-06,Siemens AG,M-1002 Electric motor,Production,10,1154.83,CC-200 Maintenance
+PO-4500573,2026-01-07,Local Hardware Weiden,M-2003 Drill bit set,MRO,2,57.76,CC-100 Production
+PO-4500877,2026-09-08,Quickparts,M-2002 Safety gloves,MRO,50,3.62,CC-200 Maintenance
+PO-4500756,2026-04-10,Hoffmann,M-2003 Drill bit set,MRO,1,63.31,CC-400 Admin
+PO-4501088,2026-09-03,QuickParts Online,M-3001 Sensor module,Electronics,20,130.76,CC-200 Maintenance
+PO-4500610,2026-11-20,Wuerth AG,M-2001 Screws M8 (100),MRO,5,13.87,CC-300 IT
+PO-4500742,2026-07-07,Local Hardware Weiden,M-2003 Drill bit set,MRO,5,63.03,CC-400 Admin
+PO-4500956,2026-02-24,Staples,M-4002 Toner cartridge,Office,2,77.21,CC-100 Production
+PO-4500907,2026-08-17,Local Hardware Weiden,M-2003 Drill bit set,MRO,5,62.51,CC-200 Maintenance
+PO-4500340,2026-08-23,WÜRTH,M-2002 Safety gloves,MRO,20,3.92,CC-200 Maintenance
+PO-4500183,2026-08-16,Siemens AG,M-1001 Hydraulic pump,Production,1,748.2,CC-300 IT
+PO-4500494,2026-11-18,Local Hardware Weiden,M-2003 Drill bit set,MRO,1,63.95,CC-400 Admin
+PO-4500839,2026-02-06,Local Hardware Weiden,M-2003 Drill bit set,MRO,5,65.12,CC-100 Production
+PO-4500782,2026-07-04,Staples,M-4001 Printer paper,Office,5,23.29,CC-300 IT
+PO-4500097,2026-05-07,Siemens AG,M-1002 Electric motor,Production,1,1145.72,CC-100 Production
+PO-4500667,2026-03-24,Bosch,M-1001 Hydraulic pump,Production,5,945.22,CC-300 IT
+PO-4500056,2026-08-07,Local Hardware Weiden,M-2001 Screws M8 (100),MRO,20,14.11,CC-100 Production
+PO-4500351,2026-07-05,Bosch GmbH,M-1002 Electric motor,Production,1,1293.68,CC-100 Production
+PO-4500837,2026-02-10,Quickparts,M-2002 Safety gloves,MRO,100,4.26,CC-100 Production
+PO-4500772,2026-01-05,Bosch GmbH,M-1002 Electric motor,Production,1,"1260,32",CC-200 Maintenance
+PO-4500040,2026-05-16,Conrad,M-3002 Cable 50m,Electronics,1,36.39,CC-300 IT
+PO-4500523,2026-06-19,Würth AG,M-2001 Screws M8 (100),MRO,50,12.98,CC-100 Production
+PO-4501151,2026-03-22,Staples Deutschland,M-4001 Printer paper,Office,1,23.23,CC-400 Admin
+PO-4501103,2026-01-02,Staples Deutschland,M-4001 Printer paper,Office,1,24.59,CC-300 IT
+PO-4500305,2026-06-07,Staples,M-4001 Printer paper,Office,20,20.53,CC-100 Production
+PO-4500216,2026-03-12,Hoffmann,M-2002 Safety gloves,MRO,20,3.66,CC-300 IT
+PO-4500826,2026-10-14,SIEMENS,M-1001 Hydraulic pump,Production,1,825.26,CC-400 Admin
+PO-4500299,2026-08-01,SIEMENS,M-1002 Electric motor,Production,1,1185.88,CC-400 Admin
+PO-4500372,2026-07-12,Wuerth AG,M-3002 Cable 50m,Electronics,2,39.46,CC-400 Admin
+PO-4500539,2026-06-15,QuickParts Online,M-3001 Sensor module,Electronics,5,144.52,CC-100 Production
+PO-4501053,2026-04-21,Quickparts,M-4002 Toner cartridge,Office,1,99.42,CC-400 Admin
+PO-4500697,2026-11-28,Local Hardware Weiden,M-2003 Drill bit set,MRO,1,73.51,CC-100 Production
+PO-4500238,2026-06-08,Siemens AG ,M-1002 Electric motor,Production,1,1183.63,CC-400 Admin
+PO-4500377,2026-04-07,conrad electronic,M-3002 Cable 50m,Electronics,10,35.13,CC-200 Maintenance
+PO-4500089,2026-06-30,WÜRTH,M-3002 Cable 50m,Electronics,2,63.13,CC-400 Admin
+PO-4501017,2026-07-03,Conrad,M-3002 Cable 50m,Electronics,1,37.54,CC-100 Production
+PO-4500530,2026-07-18,Quickparts,M-3001 Sensor module,Electronics,100,119.75,CC-200 Maintenance
+PO-4501200,2026-08-08,WÜRTH,M-2001 Screws M8 (100),MRO,100,11.71,CC-200 Maintenance
+PO-4501087,2026-10-21,Wuerth AG,M-2003 Drill bit set,MRO,50,69.68,CC-400 Admin
+PO-4500269,2026-01-25,Bosch,M-1001 Hydraulic pump,Production,1,813.83,CC-300 IT
+PO-4500039,2026-07-25,Staples Deutschland,M-4001 Printer paper,Office,1,23.79,CC-200 Maintenance
+PO-4500153,2026-08-22,Bosch GmbH,M-1002 Electric motor,Production,1,1117.5,CC-200 Maintenance
+PO-4500080,2026-09-23,Würth,M-2002 Safety gloves,MRO,10,4.03,CC-100 Production
+PO-4500430,2026-06-01,Conrad,M-3001 Sensor module,Electronics,2,134.68,CC-100 Production
+PO-4500242,2026-03-12,Siemens AG,M-3001 Sensor module,Electronics,2,145.05,CC-100 Production
+PO-4501062,2026-02-06,Staples,M-4001 Printer paper,Office,1,24.15,CC-300 IT
+PO-4500845,2026-06-15,Wuerth AG,M-3002 Cable 50m,Electronics,1,43.64,CC-200 Maintenance
+PO-4500390,2026-08-22,WÜRTH,M-2001 Screws M8 (100),MRO,50,12.36,CC-100 Production
+PO-4500346,2026-03-02,Quickparts,M-3001 Sensor module,Electronics,1,141.37,CC-300 IT
+PO-4501116,2026-04-07,Local Hardware Weiden,M-2001 Screws M8 (100),MRO,5,13.97,CC-400 Admin
+PO-4500175,2026-10-02,Bosch GmbH,M-1002 Electric motor,Production,1,1548.18,CC-400 Admin
+PO-4501133,2026-09-10,Staples Deutschland,M-4002 Toner cartridge,Office,1,81.5,CC-400 Admin
+PO-4500507,2026-05-02,SIEMENS,M-1002 Electric motor,Production,1,1324.04,CC-400 Admin
+PO-4501042,2026-10-03,BOSCH GMBH,M-1001 Hydraulic pump,Production,1,950.47,CC-200 Maintenance
+PO-4500025,2026-02-10,Bosch GmbH,M-1001 Hydraulic pump,Production,1,861.91,CC-400 Admin
+PO-4500162,2026-08-24,Hoffmann,M-2002 Safety gloves,MRO,5,"4,34",CC-100 Production
+PO-4501036,2026-02-15,Local Hardware Weiden,M-2001 Screws M8 (100),MRO,1,12.62,CC-300 IT
+PO-4500695,2026-01-16,Würth,M-3002 Cable 50m,Electronics,2,33.58,CC-200 Maintenance
+PO-4500586,2026-05-21,SIEMENS,M-1001 Hydraulic pump,Production,1,739.8,CC-400 Admin
+PO-4500120,2026-01-27,Staples,M-4001 Printer paper,Office,2,24.74,CC-400 Admin
+PO-4500059,2026-02-22,Quickparts,M-2002 Safety gloves,MRO,5,"4,69",CC-400 Admin
+PO-4500263,2026-07-02,Siemens AG,M-3001 Sensor module,Electronics,20,142.33,CC-300 IT
+PO-4501118,2026-03-13,SIEMENS,M-3001 Sensor module,Electronics,10,143.85,CC-300 IT
+PO-4500571,2026-11-01,Quickparts,M-2002 Safety gloves,MRO,50,4.68,CC-300 IT
+PO-4501001,2026-01-13,Würth AG,M-2003 Drill bit set,MRO,5,59.11,CC-100 Production
+PO-4500169,2026-12-04,Local Hardware Weiden,M-2003 Drill bit set,MRO,1,64.48,CC-100 Production
+PO-4500082,2026-08-15,Staples,M-4001 Printer paper,Office,20,19.3,CC-400 Admin
+PO-4501096,2026-08-16,Staples,M-4002 Toner cartridge,Office,2,78.23,CC-400 Admin
+PO-4500777,2026-05-01,Würth,M-2002 Safety gloves,MRO,10,3.6,CC-400 Admin
+PO-4500739,2026-01-03,QuickParts Online,M-4002 Toner cartridge,Office,5,98.7,CC-100 Production
+PO-4500911,2026-11-04,Würth AG,M-3002 Cable 50m,Electronics,10,42.41,CC-200 Maintenance
+PO-4501044,2026-06-16,Siemens AG,M-3001 Sensor module,Electronics,1,144.84,CC-100 Production
+PO-4501080,2026-03-27,Siemens AG ,M-3001 Sensor module,Electronics,2,146.93,CC-200 Maintenance
+PO-4500222,2026-07-25,Siemens AG ,M-1002 Electric motor,Production,1,1299.77,CC-100 Production
+PO-4500322,2026-02-01,Wuerth AG,M-3002 Cable 50m,Electronics,5,"38,42",CC-200 Maintenance
+PO-4501147,2026-10-04,QuickParts Online,M-4002 Toner cartridge,Office,100,97.65,CC-100 Production
+PO-4500411,2026-02-15,Staples,M-4001 Printer paper,Office,1,21.69,CC-100 Production
+PO-4500865,2026-08-15,HOFFMANN GROUP,M-2001 Screws M8 (100),MRO,100,13.63,CC-200 Maintenance
+PO-4500785,2026-08-26,BOSCH GMBH,M-1002 Electric motor,Production,1,1066.22,CC-200 Maintenance
+PO-4500114,2026-08-21,Quickparts,M-4002 Toner cartridge,Office,5,96.87,CC-300 IT
+PO-4501045,2026-07-31,Conrad Electronic,M-3001 Sensor module,Electronics,20,156.06,CC-400 Admin
+PO-4500436,2026-12-03,Conrad,M-3002 Cable 50m,Electronics,1,32.52,CC-400 Admin
+PO-4500084,2026-05-03,Local Hardware Weiden,M-2003 Drill bit set,MRO,5,56.05,CC-400 Admin
+PO-4500093,2026-03-11, bosch gmbh,M-1001 Hydraulic pump,Production,1,864.08,CC-200 Maintenance
+PO-4500302,2026-05-17,Conrad,M-3001 Sensor module,Electronics,10,152.58,CC-200 Maintenance
+PO-4500020,2026-06-24,Bosch GmbH,M-1002 Electric motor,Production,1,1266.32,CC-300 IT
+PO-4500559,2026-09-09,Siemens AG,M-1001 Hydraulic pump,Production,1,743.17,CC-100 Production
+PO-4500186,2026-01-11,QuickParts Online,M-2002 Safety gloves,MRO,1,4.63,CC-300 IT
+PO-4500228,2026-11-20,Staples,M-4001 Printer paper,Office,5,23.62,CC-300 IT
+PO-4500210,2026-03-22,WÜRTH,M-3002 Cable 50m,Electronics,5,32.96,CC-300 IT
+PO-4500334,2026-04-13,WÜRTH,M-3002 Cable 50m,Electronics,1,"43,5",CC-300 IT
+PO-4500608,2026-03-19,QuickParts Online,M-4002 Toner cartridge,Office,1,81.34,CC-200 Maintenance
+PO-4500528,2026-08-03,BOSCH GMBH,M-1002 Electric motor,Production,1,1123.41,CC-200 Maintenance
+PO-4500232,2026-09-14,Hoffmann Group,M-2002 Safety gloves,MRO,100,3.59,CC-100 Production
+PO-4500912,2026-10-13,QuickParts Online,M-4002 Toner cartridge,Office,20,83.28,CC-100 Production
+PO-4500509,2026-07-10,Quickparts,M-4002 Toner cartridge,Office,2,91.57,CC-100 Production
+PO-4500429,2026-07-20,Staples,M-4002 Toner cartridge,Office,50,98.66,CC-200 Maintenance
+PO-4500315,2026-06-03,HOFFMANN GROUP,M-2001 Screws M8 (100),MRO,2,11.53,CC-300 IT
+PO-4500081,2026-03-04,Staples,M-4002 Toner cartridge,Office,5,92.57,CC-200 Maintenance
+PO-4500791,2026-08-31,conrad electronic,M-3002 Cable 50m,Electronics,5,33.09,CC-100 Production
+PO-4501108,2026-03-25,Staples Deutschland,M-4002 Toner cartridge,Office,20,77.35,CC-200 Maintenance
+PO-4500618,2026-09-08,Conrad,M-3002 Cable 50m,Electronics,1,33.64,CC-200 Maintenance
+PO-4500552,2026-10-23,BOSCH GMBH,M-1002 Electric motor,Production,1,1115.62,CC-200 Maintenance
+PO-4500672,2026-08-15,Hoffmann Group,M-2003 Drill bit set,MRO,10,57.82,CC-300 IT
+PO-4501060,2026-08-24,Staples Deutschland,M-4001 Printer paper,Office,2,24.17,CC-400 Admin
+PO-4500239,2026-02-13,Local Hardware Weiden,M-2001 Screws M8 (100),MRO,50,12.82,CC-400 Admin
+PO-4500138,2026-07-25,Würth AG,M-3002 Cable 50m,Electronics,20,40.3,CC-400 Admin
+PO-4500026,2026-09-01,Siemens AG ,M-1002 Electric motor,Production,2,1369.05,CC-200 Maintenance
+PO-4501066,2026-02-04,conrad electronic,M-3001 Sensor module,Electronics,2,145.08,CC-200 Maintenance
+PO-4500307,2026-11-02, bosch gmbh,M-1001 Hydraulic pump,Production,1,775.88,CC-300 IT
+PO-4500341,2026-10-18,Siemens AG ,M-1001 Hydraulic pump,Production,1,770.2,CC-200 Maintenance
+PO-4500062,2026-01-20,Local Hardware Weiden,M-2001 Screws M8 (100),MRO,5,11.48,CC-200 Maintenance
+PO-4500308,2026-08-09,Staples Deutschland,M-4002 Toner cartridge,Office,10,88.59,CC-300 IT
+PO-4500905,2026-03-29,WÜRTH,M-3002 Cable 50m,Electronics,2,33.76,CC-200 Maintenance
+PO-4500923,2026-08-27,Würth AG,M-2002 Safety gloves,MRO,20,"4,21",CC-200 Maintenance
+PO-4500159,2026-08-09,Siemens AG,M-1001 Hydraulic pump,Production,1,904.72,CC-200 Maintenance
+PO-4500524,2026-10-21,Staples,M-4001 Printer paper,Office,20,25.19,CC-400 Admin
+PO-4500753,2026-05-22, bosch gmbh,M-1001 Hydraulic pump,Production,1,927.27,CC-300 IT
+PO-4500472,2026-06-25,QuickParts Online,M-4002 Toner cartridge,Office,5,138.2,CC-400 Admin
+PO-4500018,2026-03-23, bosch gmbh,M-1001 Hydraulic pump,Production,2,968.74,CC-100 Production
+PO-4501136,2026-09-09,Staples Deutschland,M-4001 Printer paper,Office,2,22.08,CC-400 Admin
+PO-4500068,2026-08-12,Conrad Electronic,M-3002 Cable 50m,Electronics,10,"38,21",CC-200 Maintenance
+PO-4501058,2026-01-07,Würth,M-2002 Safety gloves,MRO,5,4.61,CC-200 Maintenance
+PO-4501129,2026-09-01,Quickparts,M-2002 Safety gloves,MRO,1,4.18,CC-200 Maintenance
+PO-4500722,2026-06-26,Quickparts,M-2002 Safety gloves,MRO,100,3.63,CC-400 Admin
+PO-4500113,2026-08-31,Local Hardware Weiden,M-2003 Drill bit set,MRO,10,72.64,CC-400 Admin
+PO-4500726,2026-07-30,QuickParts Online,M-2002 Safety gloves,MRO,2,4.08,CC-200 Maintenance
+PO-4500517,2026-07-02,Würth,M-2001 Screws M8 (100),MRO,50,10.72,CC-100 Production
+PO-4501170,2026-03-19,Siemens AG ,M-3001 Sensor module,Electronics,5,148.08,CC-300 IT
+PO-4500416,2026-11-17,SIEMENS,M-3001 Sensor module,Electronics,100,126.48,CC-200 Maintenance
+PO-4500264,2026-02-23,Quickparts,M-2002 Safety gloves,MRO,20,4.76,CC-200 Maintenance
+PO-4501114,2026-05-25,WÜRTH,M-2001 Screws M8 (100),MRO,5,11.81,CC-400 Admin
+PO-4500847,2026-11-02,Bosch GmbH,M-1001 Hydraulic pump,Production,1,783.49,CC-200 Maintenance
+PO-4500292,2026-03-24,SIEMENS,M-1002 Electric motor,Production,1,1250.71,CC-200 Maintenance
+PO-4500252,2026-04-24,Conrad,M-3002 Cable 50m,Electronics,50,37.07,CC-300 IT
+PO-4500606,2026-08-26,Siemens AG,M-3001 Sensor module,Electronics,5,160.33,CC-400 Admin
+PO-4501026,2026-02-24,Local Hardware Weiden,M-2001 Screws M8 (100),MRO,5,10.87,CC-400 Admin
+PO-4500381,2026-07-03,WÜRTH,M-3002 Cable 50m,Electronics,20,33.56,CC-300 IT
+PO-4501056,2026-08-29,conrad electronic,M-3002 Cable 50m,Electronics,10,38.47,CC-100 Production
+PO-4500968,2026-05-25,QuickParts Online,M-4002 Toner cartridge,Office,5,90.92,CC-200 Maintenance
+PO-4500368,2026-10-23,Quickparts,M-2002 Safety gloves,MRO,50,3.86,CC-200 Maintenance
+PO-4500403,2026-02-10,conrad electronic,M-3002 Cable 50m,Electronics,5,38.21,CC-300 IT
+PO-4500679,2026-03-23,Staples,M-4002 Toner cartridge,Office,1,91.48,CC-400 Admin
+PO-4500538,2026-11-11,QuickParts Online,M-4002 Toner cartridge,Office,10,153.14,CC-200 Maintenance
+PO-4501027,2026-08-07,WÜRTH,M-2002 Safety gloves,MRO,5,4.72,CC-400 Admin
+PO-4500900,2026-09-14,Staples Deutschland,M-4001 Printer paper,Office,100,18.98,CC-200 Maintenance
+PO-4500536,2026-09-10,Local Hardware Weiden,M-2001 Screws M8 (100),MRO,10,12.38,CC-200 Maintenance
+PO-4500952,2026-11-12,WÜRTH,M-2002 Safety gloves,MRO,5,4.28,CC-300 IT
+PO-4500980,2026-11-09,Staples Deutschland,M-4002 Toner cartridge,Office,10,87.31,CC-200 Maintenance
+PO-4500497,2026-01-23,QuickParts Online,M-2002 Safety gloves,MRO,10,4.4,CC-200 Maintenance
+PO-4501104,2026-08-30,Local Hardware Weiden,M-2003 Drill bit set,MRO,2,56.79,CC-300 IT
+PO-4500460,2026-11-18,Local Hardware Weiden,M-2001 Screws M8 (100),MRO,20,11.15,CC-400 Admin
+PO-4500212,2026-12-05, bosch gmbh,M-1001 Hydraulic pump,Production,1,811.98,CC-400 Admin
+PO-4500938,2026-09-22,Wuerth AG,M-2001 Screws M8 (100),MRO,1,13.48,CC-200 Maintenance
+PO-4500174,2026-04-26,Staples,M-4001 Printer paper,Office,10,24.35,CC-300 IT
+PO-4500193,2026-01-23,Staples,M-4002 Toner cartridge,Office,5,102.1,CC-400 Admin
+PO-4500143,2026-07-28,Local Hardware Weiden,M-2003 Drill bit set,MRO,1,103.15,CC-200 Maintenance
+PO-4500230,2026-05-27,Bosch GmbH,M-1001 Hydraulic pump,Production,2,795.36,CC-100 Production
+PO-4500570,2026-08-05,Würth AG,M-2002 Safety gloves,MRO,1,4.52,CC-400 Admin
+PO-4500759,2026-05-05,Staples,M-4001 Printer paper,Office,1,23.38,CC-400 Admin
+PO-4500598,2026-11-30,SIEMENS,M-3001 Sensor module,Electronics,1,137.96,CC-200 Maintenance
+PO-4500762,2026-05-15,Staples Deutschland,M-4002 Toner cartridge,Office,5,97.17,CC-300 IT
+PO-4500155,2026-10-01, bosch gmbh,M-1002 Electric motor,Production,2,1366.55,CC-300 IT
+PO-4500885,2026-03-22,Local Hardware Weiden,M-2001 Screws M8 (100),MRO,1,13.31,CC-100 Production
+PO-4501019,2026-10-04,Staples,M-4001 Printer paper,Office,1,20.41,CC-400 Admin
+PO-4500075,2026-11-21,Bosch,M-1002 Electric motor,Production,1,1346.98,CC-100 Production
+PO-4500809,2026-10-01,Bosch GmbH,M-1001 Hydraulic pump,Production,1,937.22,CC-200 Maintenance
+PO-4500415,2026-06-03,Hoffmann,M-2001 Screws M8 (100),MRO,10,10.67,CC-100 Production
+PO-4500931,2026-06-19,Staples,M-4002 Toner cartridge,Office,100,95.05,CC-100 Production
+PO-4500641,2026-02-02,Bosch,M-1002 Electric motor,Production,1,1038.71,CC-300 IT
+PO-4500234,2026-08-13,BOSCH GMBH,M-1001 Hydraulic pump,Production,10,"857,06",CC-300 IT
+PO-4500021,2026-05-15,conrad electronic,M-3002 Cable 50m,Electronics,5,33.69,
+PO-4501122,2026-02-25,Staples Deutschland,M-4001 Printer paper,Office,10,24.97,CC-100 Production
+PO-4500030,2026-01-04,Bosch GmbH,M-1001 Hydraulic pump,Production,1,734.03,CC-100 Production
+PO-4500804,2026-11-27,Würth,M-2002 Safety gloves,MRO,10,4.01,CC-400 Admin
+PO-4500883,2026-03-12,Staples Deutschland,M-4002 Toner cartridge,Office,10,"89,33",CC-200 Maintenance
+PO-4501055,2026-10-30,Conrad Electronic,M-3002 Cable 50m,Electronics,20,42.08,CC-100 Production
+PO-4500291,2026-03-08,Staples,M-4002 Toner cartridge,Office,1,79.71,CC-100 Production
+PO-4500915,2026-05-26,conrad electronic,M-3002 Cable 50m,Electronics,5,40.91,CC-200 Maintenance
+PO-4500115,2026-04-09,Hoffmann,M-2003 Drill bit set,MRO,5,66.5,CC-100 Production
+PO-4500466,2026-08-24,Bosch GmbH,M-1001 Hydraulic pump,Production,2,888.61,CC-100 Production
+PO-4500890,2026-08-29,Local Hardware Weiden,M-2001 Screws M8 (100),MRO,1,13.11,CC-200 Maintenance
+PO-4500168,2026-06-30,Hoffmann Group,M-2003 Drill bit set,MRO,5,57.16,CC-200 Maintenance
+PO-4500408,2026-11-21,Hoffmann Group,M-2001 Screws M8 (100),MRO,2,14.07,CC-400 Admin
+PO-4500321,2026-03-19,SIEMENS,M-1001 Hydraulic pump,Production,1,849.6,CC-200 Maintenance
+PO-4501168,2026-04-20, bosch gmbh,M-1001 Hydraulic pump,Production,1,810.01,CC-300 IT
+PO-4500898,2026-06-05,Hoffmann,M-2002 Safety gloves,MRO,20,4.34,CC-400 Admin
+PO-4500705,2026-12-04,Staples,M-4001 Printer paper,Office,5,22.1,CC-200 Maintenance
+PO-4500921,2026-11-16,SIEMENS,M-3001 Sensor module,Electronics,10,124.53,CC-200 Maintenance
+PO-4500567,2026-09-25,Staples,M-4002 Toner cartridge,Office,10,98.81,CC-400 Admin
+PO-4500599,2026-01-30,Local Hardware Weiden,M-2001 Screws M8 (100),MRO,10,13.61,CC-300 IT
+PO-4500258,2026-01-25,Hoffmann Group,M-2003 Drill bit set,MRO,20,71.67,CC-400 Admin
+PO-4500256,2026-02-10,Staples Deutschland,M-4001 Printer paper,Office,5,19.69,CC-300 IT
+PO-4500728,2026-04-03,Würth,M-2001 Screws M8 (100),MRO,20,13.48,CC-100 Production
+PO-4500706,2026-03-28,Siemens AG,M-3001 Sensor module,Electronics,1,147.01,CC-300 IT
+PO-4500988,2026-03-19,Siemens AG ,M-1002 Electric motor,Production,2,1117.9,CC-400 Admin
+PO-4500498,2026-03-18,Siemens AG,M-1001 Hydraulic pump,Production,1,939.04,CC-100 Production
+PO-4500899,2026-01-28,HOFFMANN GROUP,M-2001 Screws M8 (100),MRO,5,13.04,CC-200 Maintenance
+PO-4500131,2026-06-07,WÜRTH,M-2001 Screws M8 (100),MRO,10,13.92,CC-400 Admin
+PO-4501199,2026-08-25,BOSCH GMBH,M-1001 Hydraulic pump,Production,10,933.31,CC-300 IT
+PO-4500101,2026-11-18,Conrad Electronic,M-3002 Cable 50m,Electronics,10,42.54,CC-100 Production
+PO-4500172,2026-07-07,WÜRTH,M-2002 Safety gloves,MRO,2,3.63,CC-200 Maintenance
+PO-4500492,2026-03-06,Quickparts,M-4002 Toner cartridge,Office,50,78.1,CC-100 Production
+PO-4501197,2026-08-01,SIEMENS,M-3001 Sensor module,Electronics,2,159.15,CC-200 Maintenance
+PO-4500111,2026-05-04,Würth,M-3002 Cable 50m,Electronics,2,"35,32",CC-400 Admin
+PO-4501021,2026-01-22,SIEMENS,M-1001 Hydraulic pump,Production,1,854.94,CC-100 Production
+PO-4500713,2026-10-29,HOFFMANN GROUP,M-2001 Screws M8 (100),MRO,50,13.77,CC-300 IT
+PO-4500828,2026-10-11,Local Hardware Weiden,M-2003 Drill bit set,MRO,10,74.27,CC-100 Production
+PO-4501020,2026-01-09,QuickParts Online,M-4002 Toner cartridge,Office,20,84.47,CC-300 IT
+PO-4500961,2026-02-19, bosch gmbh,M-1002 Electric motor,Production,1,1051.9,CC-200 Maintenance
+PO-4500660,2026-07-16,Würth,M-3002 Cable 50m,Electronics,20,37.57,CC-200 Maintenance
+PO-4500271,2026-09-12,Conrad,M-3001 Sensor module,Electronics,5,151.44,CC-300 IT
+PO-4500064,2026-02-05,Hoffmann,M-2002 Safety gloves,MRO,5,3.58,CC-300 IT
+PO-4500394,2026-07-01,Quickparts,M-2002 Safety gloves,MRO,10,4.28,CC-400 Admin
+PO-4501095,2026-06-29,Conrad,M-3001 Sensor module,Electronics,5,148.55,CC-400 Admin
+PO-4500893,2026-04-14,QuickParts Online,M-2002 Safety gloves,MRO,1,3.9,CC-100 Production
+PO-4500544,2026-05-31,Hoffmann Group,M-2001 Screws M8 (100),MRO,50,13.94,CC-200 Maintenance
+PO-4500779,2026-11-19,HOFFMANN GROUP,M-2001 Screws M8 (100),MRO,2,11.49,CC-300 IT
+PO-4500170,2026-01-18,Siemens AG ,M-1001 Hydraulic pump,Production,1,833.13,CC-300 IT
+PO-4500037,2026-02-08,Staples,M-4001 Printer paper,Office,20,18.74,CC-100 Production
+PO-4500244,2026-07-12,QuickParts Online,M-3001 Sensor module,Electronics,5,133.84,CC-200 Maintenance
+PO-4500083,2026-08-19,Local Hardware Weiden,M-2001 Screws M8 (100),MRO,1,11.83,CC-200 Maintenance
+PO-4500946,2026-11-10,WÜRTH,M-2002 Safety gloves,MRO,5,4.06,CC-400 Admin
+PO-4500861,2026-09-07,Hoffmann,M-2001 Screws M8 (100),MRO,20,11.6,CC-200 Maintenance
+PO-4500373,2026-03-15,Würth,M-2002 Safety gloves,MRO,20,3.75,CC-100 Production
+PO-4501047,2026-08-21,Wuerth AG,M-2001 Screws M8 (100),MRO,100,12.19,CC-400 Admin
+PO-4500752,2026-01-19,Bosch,M-1001 Hydraulic pump,Production,1,795.14,CC-200 Maintenance
+PO-4500508,2026-02-17,Bosch GmbH,M-1001 Hydraulic pump,Production,1,933.87,CC-200 Maintenance
+PO-4501038,2026-08-26,QuickParts Online,M-3001 Sensor module,Electronics,20,132.3,CC-300 IT
+PO-4500585,2026-05-08,Würth AG,M-2002 Safety gloves,MRO,10,4.75,CC-400 Admin
+PO-4500512,2026-04-30,Siemens AG,M-3001 Sensor module,Electronics,1,149.44,CC-200 Maintenance
+PO-4500178,2026-08-26,Quickparts,M-2002 Safety gloves,MRO,10,4.06,CC-400 Admin
+PO-4500277,2026-05-01,Staples,M-4001 Printer paper,Office,1,20.11,CC-300 IT
+PO-4500880,2026-06-24,SIEMENS,M-1001 Hydraulic pump,Production,1,884.85,CC-200 Maintenance
+PO-4500548,2026-02-15,Local Hardware Weiden,M-2001 Screws M8 (100),MRO,2,13.68,CC-400 Admin
+PO-4500720,2026-05-15,QuickParts Online,M-4002 Toner cartridge,Office,1,93.04,CC-400 Admin
+PO-4500477,2026-02-14,Würth AG,M-3002 Cable 50m,Electronics,10,36.35,CC-200 Maintenance
+PO-4500226,2026-11-18,Local Hardware Weiden,M-2001 Screws M8 (100),MRO,1,10.84,CC-400 Admin
+PO-4500633,2026-06-10,SIEMENS,M-1001 Hydraulic pump,Production,1,805.75,CC-100 Production
+PO-4500217,2026-08-09,Conrad Electronic,M-3001 Sensor module,Electronics,1,214.17,CC-200 Maintenance
+PO-4501054,2026-05-07,Hoffmann Group,M-2003 Drill bit set,MRO,1,69.51,CC-300 IT
+PO-4500838,2026-08-01,Quickparts,M-3001 Sensor module,Electronics,2,137.16,CC-100 Production
+PO-4500181,2026-10-04,Staples,M-4001 Printer paper,Office,50,25.04,CC-200 Maintenance
+PO-4500919,2026-11-10,Staples Deutschland,M-4002 Toner cartridge,Office,50,101.94,CC-100 Production
+PO-4500746,2026-09-18,Staples,M-4001 Printer paper,Office,1,18.82,CC-300 IT
+PO-4500902,2026-04-14,Hoffmann,M-2001 Screws M8 (100),MRO,10,14.3,CC-100 Production
+PO-4501156,2026-11-28,Bosch,M-1001 Hydraulic pump,Production,1,962.64,CC-100 Production
+PO-4500678,2026-06-12,QuickParts Online,M-4002 Toner cartridge,Office,2,89.4,CC-200 Maintenance
+PO-4500639,2026-08-13,Wuerth AG,M-3002 Cable 50m,Electronics,10,33.49,CC-400 Admin
+PO-4500045,2026-11-14,QuickParts Online,M-2002 Safety gloves,MRO,5,4.69,CC-400 Admin
+PO-4500265,2026-11-26,Siemens AG,M-1001 Hydraulic pump,Production,1,785.57,CC-400 Admin
+PO-4501089,2026-07-25,Staples Deutschland,M-4002 Toner cartridge,Office,50,83.45,CC-400 Admin
+PO-4501172,2026-05-12,Wuerth AG,M-2003 Drill bit set,MRO,20,61.22,CC-400 Admin
+PO-4500897,2026-01-21,Quickparts,M-2002 Safety gloves,MRO,1,3.83,CC-100 Production
+PO-4500851,2026-05-12,Quickparts,M-3001 Sensor module,Electronics,20,160.86,CC-100 Production
+PO-4500095,2026-08-04,SIEMENS,M-3001 Sensor module,Electronics,50,156.68,CC-100 Production
+PO-4500176,2026-05-15,Quickparts,M-3001 Sensor module,Electronics,5,120.11,CC-300 IT
+PO-4500399,2026-10-18,Staples,M-4002 Toner cartridge,Office,5,100.36,CC-300 IT
+PO-4500333,2026-03-12,QuickParts Online,M-3001 Sensor module,Electronics,5,141.03,CC-200 Maintenance
+PO-4501057,2026-02-20,Würth,M-3002 Cable 50m,Electronics,5,35.88,CC-400 Admin
+PO-4500032,2026-10-04,Local Hardware Weiden,M-2003 Drill bit set,MRO,2,71.41,CC-400 Admin
+PO-4500745,2026-12-04,Conrad Electronic,M-3002 Cable 50m,Electronics,100,40.49,CC-200 Maintenance
+PO-4500375,2026-11-28,Hoffmann Group,M-2002 Safety gloves,MRO,20,4.7,CC-400 Admin
+PO-4500409,2026-01-03,SIEMENS,M-3001 Sensor module,Electronics,10,133.57,CC-400 Admin
+PO-4500686,2026-03-27,Staples Deutschland,M-4002 Toner cartridge,Office,2,89.53,CC-100 Production
+PO-4500419,2026-04-13,Quickparts,M-3001 Sensor module,Electronics,5,140.09,CC-300 IT
+PO-4500145,2026-08-01,Local Hardware Weiden,M-2003 Drill bit set,MRO,1,62.27,CC-400 Admin
+PO-4500266,2026-02-02,Staples,M-4001 Printer paper,Office,100,19.55,CC-100 Production
+PO-4500987,2026-05-21,Hoffmann,M-2003 Drill bit set,MRO,2,72.92,CC-100 Production
+PO-4500015,2026-11-26,Quickparts,M-2002 Safety gloves,MRO,1,4.32,CC-200 Maintenance
+PO-4501119,2026-03-02,Local Hardware Weiden,M-2001 Screws M8 (100),MRO,5,11.52,CC-200 Maintenance
+PO-4500529,2026-07-03,Staples,M-4002 Toner cartridge,Office,1,81.89,CC-400 Admin
+PO-4500392,2026-05-27,Siemens AG,M-1001 Hydraulic pump,Production,1,878.42,CC-400 Admin
+PO-4500854,2026-06-21,SIEMENS,M-1002 Electric motor,Production,1,"1173,39",CC-400 Admin
+PO-4500730,2026-11-04,Wuerth AG,M-2001 Screws M8 (100),MRO,5,11.08,CC-200 Maintenance
+PO-4500802,2026-11-02,Siemens AG,M-1001 Hydraulic pump,Production,1,859.14,CC-100 Production
+PO-4500079,2026-01-03,Würth AG,M-2002 Safety gloves,MRO,10,3.87,CC-400 Admin
+PO-4500604,2026-10-14,Staples Deutschland,M-4001 Printer paper,Office,10,21.47,CC-300 IT
+PO-4500388,2026-01-31,Local Hardware Weiden,M-2001 Screws M8 (100),MRO,50,11.31,CC-100 Production
+PO-4500184,2026-11-27,Bosch,M-1002 Electric motor,Production,1,1054.0,CC-100 Production
+PO-4500836,2026-04-24,QuickParts Online,M-4002 Toner cartridge,Office,100,,CC-100 Production
+PO-4500191,2026-08-04,HOFFMANN GROUP,M-2001 Screws M8 (100),MRO,1,11.68,CC-100 Production
+PO-4500365,2026-11-01,Würth AG,M-2002 Safety gloves,MRO,2,4.12,CC-400 Admin
+PO-4500869,2026-10-03,Staples Deutschland,M-4001 Printer paper,Office,2,19.69,CC-200 Maintenance
+PO-4501160,2026-02-20,Würth,M-3002 Cable 50m,Electronics,50,39.28,CC-100 Production
+PO-4500246,2026-05-02,Würth,M-3002 Cable 50m,Electronics,10,43.54,CC-300 IT
+PO-4500882,2026-06-09,Quickparts,M-2002 Safety gloves,MRO,10,3.76,CC-400 Admin
+PO-4500275,2026-08-11,SIEMENS,M-1001 Hydraulic pump,Production,2,729.84,CC-100 Production
+PO-4500148,2026-10-28,Siemens AG ,M-1001 Hydraulic pump,Production,1,744.26,CC-400 Admin
+PO-4501130,2026-07-01,Staples,M-4001 Printer paper,Office,2,22.73,CC-400 Admin
+PO-4500295,2026-11-06,WÜRTH,M-2001 Screws M8 (100),MRO,1,11.27,CC-100 Production
+PO-4500325,2026-05-07,Local Hardware Weiden,M-2003 Drill bit set,MRO,10,62.33,CC-300 IT
+PO-4500771,2026-07-21,Staples Deutschland,M-4002 Toner cartridge,Office,5,97.61,CC-400 Admin
+PO-4500800,2026-03-11,Bosch,M-1001 Hydraulic pump,Production,1,966.69,CC-300 IT
+PO-4500540,2026-03-14,Local Hardware Weiden,M-2001 Screws M8 (100),MRO,1,11.49,CC-300 IT
+PO-4500677,2026-11-17,Quickparts,M-3001 Sensor module,Electronics,5,155.57,CC-400 Admin
+PO-4501135,2026-08-08,QuickParts Online,M-4002 Toner cartridge,Office,5,97.08,CC-100 Production
+PO-4500901,2026-06-15,Staples,M-4002 Toner cartridge,Office,2,96.98,CC-100 Production
+PO-4500769,2026-09-19,WÜRTH,M-2003 Drill bit set,MRO,2,62.14,CC-400 Admin
+PO-4500006,2026-06-26,conrad electronic,M-3002 Cable 50m,Electronics,100,32.53,CC-300 IT
+PO-4500975,2026-10-10,Hoffmann,M-2001 Screws M8 (100),MRO,20,13.9,CC-400 Admin
+PO-4501169,2026-11-17,QuickParts Online,M-4002 Toner cartridge,Office,20,93.07,CC-200 Maintenance
+PO-4500104,2026-07-05,Würth,M-3002 Cable 50m,Electronics,5,34.13,CC-200 Maintenance
+PO-4500211,2026-01-27,QuickParts Online,M-3001 Sensor module,Electronics,50,137.54,CC-200 Maintenance
+PO-4500042,2026-01-30,Staples Deutschland,M-4002 Toner cartridge,Office,1,84.48,CC-400 Admin
+PO-4500378,2026-06-20,Staples,M-4001 Printer paper,Office,5,18.92,CC-100 Production
+PO-4500147,2026-08-01,Bosch,M-1002 Electric motor,Production,1,,CC-300 IT
+PO-4501111,2026-02-09,Wuerth AG,M-2003 Drill bit set,MRO,20,68.3,CC-200 Maintenance
+PO-4501090,2026-11-08,conrad electronic,M-3001 Sensor module,Electronics,20,150.67,CC-200 Maintenance
+PO-4500206,2026-08-08,Local Hardware Weiden,M-2003 Drill bit set,MRO,2,60.97,CC-300 IT
+PO-4501069,2026-02-02,Quickparts,M-4002 Toner cartridge,Office,10,79.02,CC-300 IT
+PO-4500028,2026-11-29,WÜRTH,M-2003 Drill bit set,MRO,50,66.91,CC-400 Admin
+PO-4501105,2026-11-27,Conrad Electronic,M-3002 Cable 50m,Electronics,1,41.36,CC-100 Production
+PO-4501138,2026-04-12,WÜRTH,M-2001 Screws M8 (100),MRO,10,10.95,CC-200 Maintenance
+PO-4500205,2026-06-29,Staples,M-4001 Printer paper,Office,5,22.87,CC-100 Production
+PO-4500671,2026-06-10,Würth AG,M-3002 Cable 50m,Electronics,10,39.5,CC-100 Production
+PO-4500625,2026-05-19,conrad electronic,M-3002 Cable 50m,Electronics,2,39.14,CC-200 Maintenance
+PO-4500412,2026-07-31,SIEMENS,M-3001 Sensor module,Electronics,5,208.47,CC-100 Production
+PO-4500741,2026-11-30,conrad electronic,M-3001 Sensor module,Electronics,2,133.33,CC-300 IT
+PO-4501033,2026-02-15,Bosch,M-1001 Hydraulic pump,Production,1,924.68,CC-400 Admin
+PO-4500074,2026-04-20,Staples,M-4001 Printer paper,Office,2,19.04,CC-200 Maintenance
+PO-4501143,2026-01-16,QuickParts Online,M-2002 Safety gloves,MRO,2,3.92,CC-100 Production
+PO-4500999,2026-01-05,Hoffmann Group,M-2001 Screws M8 (100),MRO,100,13.37,CC-100 Production
+PO-4500207,2026-06-08,Bosch,M-1001 Hydraulic pump,Production,2,893.99,CC-300 IT
+PO-4500868,2026-02-26,Hoffmann,M-2001 Screws M8 (100),MRO,5,19.98,CC-400 Admin
